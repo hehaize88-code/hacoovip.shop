@@ -39,8 +39,9 @@ window.OopCatalog = (() => {
       return el;
     };
     root.replaceChildren();
-    const h=node('h1','Image search'), form=node('form'),drop=node('label','Upload an image','upload-zone');
-    const file=node('input');file.type='file';file.accept='image/*';drop.append(file);
+    const h=node('h1','Image search'), form=node('form'),drop=node('label',null,'upload-zone');
+    const file=node('input');file.type='file';file.accept='image/*';const filename=node('span',null,'upload-name');filename.setAttribute('aria-live','polite');
+    drop.append(node('span','Upload an image','button'),file,filename);
     const tools=node('div',null,'visual-url'),input=node('input');input.type='url';input.placeholder=text('Image URL');input.setAttribute('aria-label',text('Image URL'));
     const submit=node('button','Search');submit.type='submit';tools.append(input,submit);
     form.append(drop,tools);
@@ -52,6 +53,7 @@ window.OopCatalog = (() => {
     function show(key,suffix='') {state.textContent=text(key)+suffix;state.removeAttribute('data-i18n');if(!suffix)state.setAttribute('data-i18n',key);window.OopLocale?.localize?.(state);}
     async function search(upload,url) {
       const serial=++current;
+      filename.textContent=upload?.name || '';
       results.replaceChildren();preview.hidden=true;
       if(objectURL)URL.revokeObjectURL(objectURL);
       show('Searching…');
