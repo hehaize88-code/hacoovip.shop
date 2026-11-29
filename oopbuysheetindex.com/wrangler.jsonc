@@ -1,0 +1,16 @@
+{
+  "name": "oopbuysheetindex-com",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-11-28",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "oopbuysheetindex.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.oopbuysheetindex.com",
+      "custom_domain": true
+    }
+  ]
+}
