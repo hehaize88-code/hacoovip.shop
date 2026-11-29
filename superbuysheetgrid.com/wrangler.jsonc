@@ -1,0 +1,1 @@
+{"name":"superbuysheetgrid-com","main":"dist/server/index.js","compatibility_date":"2026-11-29","workers_dev":false,"routes":[{"pattern":"superbuysheetgrid.com","custom_domain":true},{"pattern":"www.superbuysheetgrid.com","custom_domain":true}]}
