@@ -1,0 +1,16 @@
+{
+  "name": "litbuysheetindex-com",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-11-28",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "litbuysheetindex.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.litbuysheetindex.com",
+      "custom_domain": true
+    }
+  ]
+}
