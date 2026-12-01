@@ -328,3 +328,19 @@ export async function detail(id, withSeller=true) {
     buy:marketId ? 'https://www.lovegobuy.com/product?id='+marketId+'&shop_type=weidian' : ''};
 }
 
+
+// Used by the sitemap refresh command. Read the same listing and ordering as the storefront.
+export async function sitemapCatalogIds() {
+  const firstHtml = await read(defaultList);
+  const {size, total} = await listingSummary(defaultList, firstHtml);
+  if (!total) throw new Error('Cannot build a sitemap from an empty catalog');
+  const ids = parseCards(firstHtml).map(card => Number(card.id));
+  const pageCount = Math.ceil(total / size);
+  for (let start = 2; start <= pageCount; start += 5) {
+    const pages = Array.from({length: Math.min(5, pageCount - start + 1)}, (_, i) => start + i);
+    const results = await Promise.all(pages.map(async n => parseCards(await read(listingPage(defaultList, n)))));
+    for (const rows of results) ids.push(...rows.map(card => Number(card.id)));
+  }
+  if (ids.length !== total || new Set(ids).size !== total) throw new Error('Catalog changed during sitemap refresh');
+  return ids.sort((a, b) => b - a);
+}

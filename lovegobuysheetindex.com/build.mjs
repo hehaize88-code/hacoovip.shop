@@ -1,5 +1,4 @@
 import fs from 'node:fs'
-import {imageReferences} from './visual-data.mjs'
 import * as browserScripts from './browser-scripts.mjs'
 const read=file=>fs.readFileSync(new URL(file,import.meta.url),'utf8')
 const inject=(name,value)=>'const '+name+'='+JSON.stringify(value)+';\n'
@@ -9,11 +8,20 @@ function wrap(files,bindings){
  return 'const {'+list+'}=(()=>{\n'+files.map(moduleSource).join('\n')+'\nreturn {'+list+'};})();\n'
 }
 // Preserve browser code before the Worker bundler adds runtime-only helpers.
+let sitemapIds = JSON.parse(read('catalog-ids.json'))
+if (process.env.CI || process.env.WORKERS_CI) {
+ try {
+  const {sitemapCatalogIds} = await import('./source.mjs')
+  sitemapIds = await sitemapCatalogIds()
+ } catch (error) {
+  console.warn('Using the checked catalog snapshot for sitemaps:', error.message)
+ }
+}
 const worker=[
  ...Object.entries(browserScripts).map(([name,fn])=>inject(name+'Source',fn.toString())),
  inject('css',['theme.css','product.css','visual.css'].map(read).join('\n')),
  inject('brandAssets',Object.fromEntries(['logo.png','favicon.ico'].map(name=>[name,fs.readFileSync(new URL('./brand/'+name,import.meta.url)).toString('base64')]))),
- inject('productIds',[...new Set(imageReferences.map(([,id])=>id))]),
+ inject('productIds',sitemapIds),
  inject('seed',JSON.parse(read('rates-seed.json'))),
  wrap(['money.mjs'],['currencies','ratesResponse','priceTag']),
  wrap(['locale-west.mjs'],['westCopy']),
