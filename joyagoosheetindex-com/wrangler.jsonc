@@ -16,5 +16,8 @@
       "pattern": "www.joyagoosheetindex.com",
       "custom_domain": true
     }
-  ]
+  ],
+  "vars": {
+    "GA_MEASUREMENT_ID": "G-E83ZVCVV90"
+  }
 }
