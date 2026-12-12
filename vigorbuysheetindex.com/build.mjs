@@ -10,7 +10,7 @@ function wrap(files,bindings){
 // Preserve browser code before the Worker bundler adds runtime-only helpers.
 const worker=[
  ...Object.entries(browserScripts).map(([name,fn])=>inject(name+'Source',fn.toString())),
- inject('css',['theme.css','product.css','visual.css'].map(read).join('\n')),
+ inject('css',['theme.css','product.css','visual.css','mobile.css'].map(read).join('\n')),
  inject('seed',JSON.parse(read('rates-seed.json'))),
  wrap(['money.mjs'],['currencies','ratesResponse','priceTag']),
  wrap(['locale-west.mjs'],['westCopy']),
