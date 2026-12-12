@@ -88,6 +88,7 @@ async function render(request,env={},ctx){
  if(url.pathname==='/')return Response.redirect(primary+'/en/'+url.search,308)
  if(Object.hasOwn(languages,parts[0])&&!url.pathname.endsWith('/'))return Response.redirect(primary+url.pathname+'/'+url.search,308)
  if(url.pathname==='/googledec2538cb510c9a8.html')return new Response('google-site-verification: googledec2538cb510c9a8.html')
+ if(url.pathname==='/BingSiteAuth.xml')return new Response('<?xml version="1.0"?><users><user>5C3F81E3632C3A1AB9E5CF1F80D171BD</user></users>',{headers:{'content-type':'application/xml; charset=utf-8'}})
  if(url.pathname==='/robots.txt')return new Response('User-agent: *\nAllow: /\nDisallow: /visual-api/\nSitemap: '+primary+'/sitemap.xml\n')
  if(url.pathname.startsWith('/sitemap')&&url.pathname.endsWith('.xml'))return sitemap(request,ctx)
  if(url.pathname==='/exchange-rates.json')return ratesResponse()
