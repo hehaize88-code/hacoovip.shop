@@ -50,3 +50,25 @@ try{
  assert(markup.includes('https://eastmallbuy.com/web/#/item/index?tp=micro&amp;searchlang=en&amp;tid=7789148271'))
  assert(!markup.includes('iTaoBuy'))
 }finally{globalThis.fetch=oldFetch}
+
+// Run the browser bootstrap with no Worker globals or bundler helpers available.
+const searchPage=await(await req('/en/image-search/')).text()
+const words=searchPage.match(/id="visual-words">([^<]+)/)[1]
+const client=[...searchPage.matchAll(/<script>(.*?)<\/script>/gs)].find(m=>m[1].includes('visual-file'))[1]
+const els={}
+function fakeElement(id){
+ return {id,style:{},textContent:id==='visual-words'?words:'',addEventListener(k,f){this[k]=f},removeAttribute(){},append(){},replaceChildren(...items){this.items=items}}
+}
+const doc={...fakeElement('doc'),documentElement:{lang:'en'},createElement:fakeElement,getElementById(id){return els[id]??=fakeElement(id)}}
+const run=new Function('document','window','fetch',client)
+run(doc,fakeElement('window'),req)
+for(const [id,event] of [['visual-file','change'],['visual-form','submit'],['visual-drop','drop']])assert.equal(typeof els[id][event],'function')
+assert.equal(typeof doc.paste,'function')
+for (const i of [27169,27283]){
+ const [src,id]=refs[i]
+ els['visual-url'].value=new URL(src,'https://www.cnfanshp.com').href+'?width=200'
+ els['visual-form'].submit({preventDefault(){}})
+ await new Promise(resolve=>setImmediate(resolve))
+ assert(els['visual-results'].items.some(x=>x.href.startsWith('/en/product/'+id+'/')),els['visual-status'].textContent)
+}
+console.log('Search events and source/style links passed')

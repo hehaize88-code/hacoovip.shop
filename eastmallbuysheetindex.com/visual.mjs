@@ -20,7 +20,11 @@ function compareMatches(left,right){
   return Number(secondOrigin)-Number(firstOrigin)||left.distance-right.distance||left.id-right.id
 }
 function matchesForSignature(descriptor) {
-  if(!signatures) signatures=Uint8Array.from(atob(imageSignatures),value=>value.charCodeAt(0))
+  if(!signatures){
+    const raw=atob(imageSignatures)
+    signatures=new Uint8Array(raw.length)
+    for(let i=0;i<raw.length;i++)signatures[i]=raw.charCodeAt(i)
+  }
   const results=new Map()
   for(let i=0,offset=0;i<imageReferences.length;i++,offset+=stride) {
     let ph=0,dh=0
@@ -154,15 +158,39 @@ function visualClient(){
     try{
       const params=new URLSearchParams({lang:document.documentElement.lang})
       if(upload){
-        if(upload.size>20*1024*1024||!upload.type.startsWith('image/'))throw Error()
+        input.value=''
+        if(upload.size>20*1024*1024||(upload.type&&!upload.type.startsWith('image/')))throw Error()
         objectURL=URL.createObjectURL(upload)
         params.set('sig',await signature(objectURL))
         if(serial!==sequence)return
         preview.src=objectURL;preview.hidden=false
-      }else params.set('url',url)
+      }else{
+        const link=new URL(url)
+        if(!['http:','https:'].includes(link.protocol)||link.username||link.password)throw Error()
+        link.search='';link.hash=''
+        params.set('url',link.href)
+      }
       const response=await fetch('/visual-api/search?'+params)
       if(!response.ok)throw Error()
-      const matches=await response.json()
+      let matches=await response.json()
+      if(serial!==sequence)return
+      if(!upload&&!matches.length){
+        const src=params.get('url')
+        const thumb=await fetch('/visual-api/thumb?src='+encodeURIComponent(src),{signal:AbortSignal.timeout(9000)})
+        if(serial!==sequence)return
+        if(thumb.ok){
+          const blob=await thumb.blob()
+          if(serial!==sequence)return
+          const obj=objectURL=URL.createObjectURL(blob)
+          const sig=await signature(obj)
+          if(serial!==sequence)return
+          preview.src=obj;preview.hidden=false
+          params.set('sig',sig)
+          const retry=await fetch('/visual-api/search?'+new URLSearchParams({lang:params.get('lang'),sig}))
+          if(!retry.ok)throw Error()
+          matches=await retry.json()
+        }
+      }
       if(serial!==sequence)return
       ranked=matches
       query={descriptor:params.get('sig'),url:params.get('url'),lang:params.get('lang')}
@@ -174,7 +202,7 @@ function visualClient(){
         showProgress()
       }
       draw()
-      if(!ranked.some(m=>m.distance<1)&&serial===sequence)await searchRemaining(true)
+      if(!ranked.some(m=>m.distance<8)&&serial===sequence)await searchRemaining(true)
     }catch{if(serial===sequence)state.textContent=words.imageError}
   }
   function checkpointKey(){
@@ -248,7 +276,8 @@ function visualClient(){
             while(next<photos.length&&!abort.signal.aborted){
               const image=photos[next++];let distance=Infinity
               try{
-                if(target)distance=normalized(image)===target?0:Infinity
+                if(target&&normalized(image)===target)distance=0
+                else if(!q)continue
                 else{
                   const thumb=new URL(image);thumb.searchParams.set('w','128');thumb.searchParams.set('h','128')
                   const r=await fetch("/visual-api/thumb?src="+encodeURIComponent(image),{signal:abort.signal,credentials:'omit',referrerPolicy:'no-referrer'})
@@ -284,9 +313,18 @@ function visualClient(){
   file.addEventListener('change',()=>{if(file.files[0])search(file.files[0]);file.value=''})
   document.getElementById('visual-form').addEventListener('submit',e=>{e.preventDefault();if(input.value.trim())search(null,input.value.trim())})
   const zone=document.getElementById('visual-drop')
+  zone.style.cursor='pointer'
+  zone.addEventListener('click',e=>{if(!e.target.closest('label,input'))file.click()})
+  document.addEventListener('paste',e=>{
+    const image=Array.from(e.clipboardData?.files||[]).find(f=>f.type.startsWith('image/'))
+    if(image){e.preventDefault();search(image)}
+  })
   zone.addEventListener('dragover',event=>{event.preventDefault();zone.classList.add('over')})
   zone.addEventListener('dragleave',()=>zone.classList.remove('over'))
-  zone.addEventListener('drop',event=>{event.preventDefault();zone.classList.remove('over');if(event.dataTransfer.files[0])search(event.dataTransfer.files[0])})
+  zone.addEventListener('drop',event=>{event.preventDefault();zone.classList.remove('over');const dt=event.dataTransfer
+    if(dt.files[0])return search(dt.files[0])
+    const link=dt.getData('text/uri-list').split(/\r?\n/).find(v=>/^https?:/.test(v))
+    if(link){input.value=link;search(null,link)}})
 }
 const scanLabels={
   nl:['Zoeken in de overige verkopersfoto’s','Pauzeren','Aanbiedingen gecontroleerd','Niet beschikbaar','Geschatte resterende tijd'],
@@ -316,5 +354,5 @@ const scanLabels={
 }
 export function visualView({lang,t,escape,base}){
   const words=Object.fromEntries(['matches','searching','imageError','empty'].map(k=>[k,t[k]]));words.base=base;words.version=imageMeta.sellerImages;words.advanced=scanLabels[lang]||scanLabels.en
-  return '<section class="visual"><h1>'+escape(t.imgSearch)+'</h1><p>'+escape(t.imageHint)+'</p><div id="visual-drop" class="visual-drop"><label class="btn" for="visual-file">'+escape(t.uploadImage)+'</label><input type="file" accept="image/*" id="visual-file"><small>JPG · PNG · WebP</small><img id="visual-preview" alt="" hidden></div><form id="visual-form" class="search"><input type="url" id="visual-url" required placeholder="'+escape(t.imageUrl)+'" aria-label="'+escape(t.imageUrl)+'"><button>'+escape(t.search)+'</button></form><p id="visual-status" role="status" aria-live="polite"></p><div id="visual-advanced" hidden><button id="visual-scan" type="button">'+escape(words.advanced[0])+'</button><button id="visual-pause" hidden type="button">'+escape(words.advanced[1])+'</button><p id="visual-progress" role="status"></p></div><div id="visual-results" class="cards"></div></section><script type="application/json" id="visual-words">'+JSON.stringify(words).replace(/</g,'\\u003c')+'</script><script>('+visualClient.toString()+')()</script>'
+  return '<section class="visual"><h1>'+escape(t.imgSearch)+'</h1><p>'+escape(t.imageHint)+'</p><div id="visual-drop" class="visual-drop"><label class="btn" for="visual-file">'+escape(t.uploadImage)+'</label><input type="file" accept="image/*" id="visual-file"><small>JPG · PNG · WebP · GIF · 20 MB</small><img id="visual-preview" alt="" hidden></div><form id="visual-form" class="search"><input type="url" id="visual-url" required placeholder="'+escape(t.imageUrl)+'" aria-label="'+escape(t.imageUrl)+'"><button>'+escape(t.search)+'</button></form><p id="visual-status" role="status" aria-live="polite"></p><div id="visual-advanced" hidden><button id="visual-scan" type="button">'+escape(words.advanced[0])+'</button><button id="visual-pause" hidden type="button">'+escape(words.advanced[1])+'</button><p id="visual-progress" role="status"></p></div><div id="visual-results" class="cards"></div></section><script type="application/json" id="visual-words">'+JSON.stringify(words).replace(/</g,'\\u003c')+'</script><script>('+visualClient.toString()+')()</script>'
 }
