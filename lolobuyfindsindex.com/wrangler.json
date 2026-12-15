@@ -1,0 +1,9 @@
+{
+ "name":"lolobuyfindsindex-com",
+ "main":"worker/index.js",
+ "compatibility_date":"2026-10-01",
+ "workers_dev":false,
+ "preview_urls":false,
+ "build":{"command":"npm run build"},
+ "routes":[{"pattern":"lolobuyfindsindex.com","custom_domain":true},{"pattern":"www.lolobuyfindsindex.com","custom_domain":true}]
+}
