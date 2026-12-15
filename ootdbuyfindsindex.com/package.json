@@ -1,0 +1,1 @@
+{"name":"ootdbuyfindsindex-com","private":true,"type":"module","scripts":{"build":"node build.mjs","test":"npm run build && node test.mjs","deploy":"npx wrangler deploy"}}
