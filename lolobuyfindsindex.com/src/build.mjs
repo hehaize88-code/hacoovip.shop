@@ -21,4 +21,14 @@ const worker=[
  moduleSource('live.mjs'),moduleSource('app.mjs')
 ]
 fs.mkdirSync('../worker',{recursive:true})
-fs.writeFileSync('../worker/index.js',worker.join('\n'))
+// Capture browser code before Wrangler instruments nested functions.
+let bundle=worker.join('\n')
+for(const name of ['bindLanguagePicker','moneyScript','bindProduct','visualClient','compare']){
+ const start=bundle.indexOf((name==='compare'?'async ':'')+'function '+name+'(')
+ const end=bundle.indexOf(name==='compare'?"\n return new Response('<!DOCTYPE html><html lang=\"zh-CN\"":"\n}",start)+(name==='compare'?0:2)
+ if(start<0||end<=start)throw Error(name)
+ const source=bundle.slice(start,end)
+ new Function('return ('+source+')')
+ bundle=bundle.replace(name+'.toString()',()=>JSON.stringify(source))
+}
+fs.writeFileSync('../worker/index.js',bundle)
