@@ -1,5 +1,5 @@
 const host='https://lolobuyfindsindex.com'
-const metadata={ga:'',google:'',bing:''}
+const metadata={ga:'G-VHD8XQDSLF',google:'vIQearT2MY4AbPJnC_-FF5r3y-Mz3sScYmAGERZTZQc',bing:'5C3F81E3632C3A1AB9E5CF1F80D171BD'}
 function sitemap(){
  const base=Object.keys(languages).flatMap(lang=>['','spreadsheet/','categories/','faq/','image-search/'].map(path=>lang==='en'&&!path?'':lang+'/'+path))
  const products=Object.keys(imageNames).filter(id=>/^\d+$/.test(id)).map(id=>'en/product/'+id+'/')
