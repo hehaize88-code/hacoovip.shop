@@ -26,6 +26,15 @@ async function getCatalog(opts){
 async function render(request){
  const url=new URL(request.url), parts=url.pathname.split('/').filter(Boolean)
  const primary='https://kakobuysheetbox.com'
+ // Each robots origin gets its own direct response, independent of catalog requests.
+ if(url.pathname==='/robots.txt' && ['kakobuysheetbox.com','www.kakobuysheetbox.com'].includes(url.hostname)){
+  const rules='User-agent: *\nAllow: /\nDisallow: /visual-api/\nDisallow: /style-thumb\nSitemap: '+primary+'/sitemap.xml\n'
+  return new Response(request.method==='HEAD'?null:rules,{status:200,headers:{
+   'Content-Type':'text/plain; charset=utf-8',
+   'Cache-Control':'public, max-age=300, stale-if-error=86400',
+   'X-Content-Type-Options':'nosniff'
+  }})
+ }
  if(url.origin!==primary||url.pathname==='/en/')return Response.redirect(primary+(url.pathname==='/en/'?'/':url.pathname)+url.search,308)
  if(url.pathname==='/googledec2538cb510c9a8.html')return new Response('google-site-verification: googledec2538cb510c9a8.html',{headers:{'content-type':'text/html'}})
  if(!parts.length)parts.push('en')
@@ -43,7 +52,6 @@ async function render(request){
  if(['/favicon.ico','/favicon.jpg','/favicon.png'].includes(url.pathname))return new Response(Uint8Array.from(atob(favicon),c=>c.charCodeAt(0)),{headers:{'content-type':'image/x-icon'}})
  if(url.pathname==='/brand/logo.png' && brandLogo)return new Response(Uint8Array.from(atob(brandLogo),v=>v.charCodeAt(0)),{headers:{'content-type':'image/png','cache-control':'public,max-age=86400'}})
 
- if(url.pathname==='/robots.txt')return new Response('User-agent: *\nAllow: /\nDisallow: /visual-api/\nDisallow: /style-thumb\nSitemap: '+primary+'/sitemap.xml\n',{headers:{'content-type':'text/plain; charset=utf-8'}})
  const xml=(tag,rows)=>new Response('<?xml version="1.0" encoding="UTF-8"?><'+tag+' xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+rows+'</'+tag+'>',{headers:{'content-type':'application/xml; charset=utf-8','cache-control':'public,max-age=3600'}})
  if(url.pathname==='/sitemap.xml')return xml('sitemapindex',Object.keys(languages).map(k=>'<sitemap><loc>'+primary+'/sitemap-'+k+'.xml</loc></sitemap>').join(''))
  const map=url.pathname.match(/^\/sitemap-([a-zA-Z-]+)\.xml$/)
