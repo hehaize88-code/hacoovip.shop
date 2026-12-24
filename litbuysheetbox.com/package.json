@@ -1,0 +1,1 @@
+{"name":"litbuysheetbox-com","type":"module","private":true,"scripts":{"build":"cd src && node build.mjs","deploy":"npx wrangler deploy"}}
