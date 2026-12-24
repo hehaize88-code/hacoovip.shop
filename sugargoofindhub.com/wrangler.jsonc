@@ -1,0 +1,1 @@
+{"name":"sugargoofindhub-com","main":"dist/server/index.js","compatibility_date":"2026-06-01","workers_dev":false,"build":{"command":"node build.mjs"},"routes":[{"pattern":"sugargoofindhub.com","custom_domain":true},{"pattern":"www.sugargoofindhub.com","custom_domain":true}]}
