@@ -9,4 +9,4 @@ function discover(path,primary){
  return send('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+pages.map(p=>'<url><loc>'+primary+p+'</loc></url>').join('\n')+'\n</urlset>','application/xml')
  }
 }
-const headTags='<meta name="google-site-verification" content="2DViViXhO6fE10P5g3mrh4fC_VjGLXN_QkY2z7EixQ0"><meta name="msvalidate.01" content="5C3F81E3632C3A1AB9E5CF1F80D171BD">'
+const headTags='<script async src="https://www.googletagmanager.com/gtag/js?id=G-K769LTE98W"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-K769LTE98W")</script><meta name="google-site-verification" content="2DViViXhO6fE10P5g3mrh4fC_VjGLXN_QkY2z7EixQ0"><meta name="msvalidate.01" content="5C3F81E3632C3A1AB9E5CF1F80D171BD">'
