@@ -11,6 +11,18 @@ function bindLanguagePicker(){
  document.addEventListener('pointerdown',event=>{if(picker.open&&!picker.contains(event.target))picker.open=false})
  picker.addEventListener('keydown',event=>{if(event.key==='Escape'){picker.open=false;summary.focus()}})
 }
+async function getCatalog(opts){
+ try{return await catalog(opts)}catch(err){
+  if(opts.cat)throw err
+  const all=Object.keys(imageNames).reverse().filter(k=>!opts.q||imageNames[k].toLowerCase().includes(opts.q.toLowerCase()))
+  const items=all.slice((opts.page-1)*20,opts.page*20).map(id=>{
+   const ref=imageReferences.find(r=>r[0].startsWith('/')&&r.includes(Number(id)))
+   return {id,name:imageNames[id],image:ref?'https://www.cnfanshp.com'+ref[0]:''}
+  })
+  if(!items.length)throw err
+  return {items,categories:[],total:all.length,pages:Math.ceil(all.length/20)}
+ }
+}
 async function render(request){
  const url=new URL(request.url), parts=url.pathname.split('/').filter(Boolean)
  const primary='https://kakobuysheetbox.com'
@@ -65,7 +77,7 @@ async function render(request){
  }else if(route==='image-search'){title=t.imgSearch;body=visualView({lang,t,escape,base})
  }else if(['home','spreadsheet','categories','faq'].includes(route)){
  if(route==='faq'){title=t.faq;body=faq}else{
- const d=await catalog({page,cat,count:route!=='home',q:sourceQuery(q,lang)}),items=d.items,labels=await pageNames(items.map(p=>p.name),lang),name=p=>labels.get(p.name)
+ const d=await getCatalog({page,cat,count:route!=='home',q:sourceQuery(q,lang)}),items=d.items,labels=await pageNames(items.map(p=>p.name),lang),name=p=>labels.get(p.name)
  const chips='<div class="chips"><a class="'+(!cat?'active':'')+'" href="'+link()+'">'+t.all+'</a>'+d.categories.filter(c=>!['all','allproducts'].includes(String(c.id).toLowerCase())).map(c=>'<a class="'+(cat===String(c.id)?'active':'')+'" href="'+link({cat:c.id})+'">'+escape(localName(c.name,lang))+'</a>').join('')+'</div>'
  const cards=(list)=>'<div class="cards">'+list.map(p=>'<a class="card" href="'+idlink(p.id)+'"><div class="photo">'+(p.image?image(p.image,name(p)):'<span>—</span>')+'</div><h3>'+escape(name(p))+'</h3>'+(p.price?'<span class="cost">'+t.price+' · '+priceTag(p.price,lang)+'</span>':'')+'</a>').join('')+'</div>'
  if(route==='home'){
@@ -77,7 +89,7 @@ async function render(request){
  }}
  }else{status=404;body='<section class="notice"><h1>404</h1><a href="'+base+'">'+t.home+'</a></section>'}
  }catch(e){console.error('catalog response:',String(e).slice(0,150));status=e.message==='missing'?404:503;body='<section class="notice"><h1>'+t.error+'</h1><a href="'+escape(url.pathname+url.search)+'">'+t.retry+'</a></section>'}
- const html='<!doctype html><html lang="'+lang+'"><head><meta charset="utf-8"><meta name="google-site-verification" content="5jjbmwT1PcUkcqRfTzycYb4k8qPS34HJ7N4Y_l4wKyg"><meta name="msvalidate.01" content="5C3F81E3632C3A1AB9E5CF1F80D171BD"><meta name="description" content="'+escape(title+' · '+t.intro)+'"><link rel="icon" type="image/x-icon" href="/favicon.ico"><meta name="viewport" content="width=device-width,initial-scale=1">'+(status===200?'<link rel="canonical" href="'+escape(primary+url.pathname+url.search)+'">':'<meta name="robots" content="noindex">')+Object.keys(languages).map(k=>'<link rel="alternate" hreflang="'+k+'" href="'+escape(primary+localizedPath(k))+'">').join('')+'<link rel="alternate" hreflang="x-default" href="'+escape(primary+localizedPath('en'))+'"><title>'+escape(title)+' | Kakobuy</title><style>'+css+'</style></head><body><header><div class="wrap"><a class="brand" href="'+base+'">'+(brandLogo?'<img src="/brand/logo.png" alt="Kakobuy">':'Kakobuy')+'</a><nav><a href="'+base+'">'+t.home+'</a><a href="'+link()+'">'+t.sheet+'</a><a href="'+base+'categories/">'+t.categories+'</a><a href="'+base+'image-search/">'+t.imgSearch+'</a><a href="'+base+'faq/">'+t.faq+'</a></nav><div class="actions">'+langNav+'<select class="language currency" id="currency" aria-label="'+escape(t.currency)+'">'+currencies.map(c=>'<option>'+c+'</option>').join('')+'</select><a class="btn" href="'+register+'">'+t.register+'</a></div></div></header><main class="wrap">'+body+'</main><footer class="wrap foot"><strong>'+escape(t.hero)+'</strong><a href="'+base+'faq/">'+t.faq+'</a><a href="https://www.exchangerate-api.com/" rel="external">ExchangeRate-API · <span data-rate-date></span></a></footer><script type="application/json" id="rate-seed">'+JSON.stringify(seed)+'</script><script>('+bindLanguagePicker.toString()+')();('+moneyScript.toString()+')()</script></body></html>'
+ const html='<!doctype html><html lang="'+lang+'"><head><meta charset="utf-8"><script async src="https://www.googletagmanager.com/gtag/js?id=G-L1CNSDQ9D9"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-L1CNSDQ9D9");</script><meta name="google-site-verification" content="5jjbmwT1PcUkcqRfTzycYb4k8qPS34HJ7N4Y_l4wKyg"><meta name="msvalidate.01" content="5C3F81E3632C3A1AB9E5CF1F80D171BD"><meta name="description" content="'+escape(title+' · '+t.intro)+'"><link rel="icon" type="image/x-icon" href="/favicon.ico"><meta name="viewport" content="width=device-width,initial-scale=1">'+(status===200?'<link rel="canonical" href="'+escape(primary+url.pathname+url.search)+'">':'<meta name="robots" content="noindex">')+Object.keys(languages).map(k=>'<link rel="alternate" hreflang="'+k+'" href="'+escape(primary+localizedPath(k))+'">').join('')+'<link rel="alternate" hreflang="x-default" href="'+escape(primary+localizedPath('en'))+'"><title>'+escape(title)+' | Kakobuy</title><style>'+css+'</style></head><body><header><div class="wrap"><a class="brand" href="'+base+'">'+(brandLogo?'<img src="/brand/logo.png" alt="Kakobuy">':'Kakobuy')+'</a><nav><a href="'+base+'">'+t.home+'</a><a href="'+link()+'">'+t.sheet+'</a><a href="'+base+'categories/">'+t.categories+'</a><a href="'+base+'image-search/">'+t.imgSearch+'</a><a href="'+base+'faq/">'+t.faq+'</a></nav><div class="actions">'+langNav+'<select class="language currency" id="currency" aria-label="'+escape(t.currency)+'">'+currencies.map(c=>'<option>'+c+'</option>').join('')+'</select><a class="btn" href="'+register+'">'+t.register+'</a></div></div></header><main class="wrap">'+body+'</main><footer class="wrap foot"><strong>'+escape(t.hero)+'</strong><a href="'+base+'faq/">'+t.faq+'</a><a href="https://www.exchangerate-api.com/" rel="external">ExchangeRate-API · <span data-rate-date></span></a></footer><script type="application/json" id="rate-seed">'+JSON.stringify(seed)+'</script><script>('+bindLanguagePicker.toString()+')();('+moneyScript.toString()+')()</script></body></html>'
  return new Response(html.replaceAll('href="/en/"','href="/"'),{status,headers:{'x-robots-tag':status===200&&!q?'index, follow':'noindex, follow','content-type':'text/html; charset=utf-8','cache-control':status===200?'public, max-age=60, s-maxage=300':'no-store'}})
 }
 export default {fetch:render}

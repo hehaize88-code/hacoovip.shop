@@ -17,7 +17,7 @@ const worker=[
  wrap(['catalog-locales.mjs','i18n.mjs'],['languages','copy','pageNames','localName','localOption','sourceQuery']),
  wrap(['source.mjs'],['catalog','detail','sellerData']),
  wrap(['product.mjs'],['productView']),
- wrap(['visual-data.mjs','visual.mjs'],['visualView','visualApi','imageNames']),
+ wrap(['visual-data.mjs','visual.mjs'],['visualView','visualApi','imageNames','imageReferences']),
  moduleSource('app.mjs')
 ]
 fs.mkdirSync('dist/server',{recursive:true})

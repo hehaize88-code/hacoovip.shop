@@ -5,19 +5,32 @@ const defaultList = '/index.php?m=home&c=Lists&a=index&tid=1&sort=new&sort_asc=d
 
 async function read(path, allowMissing=false) {
   let lastError;
-  for (const host of [origin, 'https://cnfanshp.com']) {
+  const cache=globalThis.caches?.default;
+  const key=new Request('https://kakobuysheetbox.com/__source_cache_v1'+path)
+  const saved=cache?await cache.match(key).catch(()=>null):null
+  if(saved && Date.now()-Number(saved.headers.get('x-fetched'))<300000)return saved.text()
+  async function loadHost(host){
+
     try {
       const response = await fetch(new URL(path, host), {
-        headers: { Accept: 'text/html', 'User-Agent': 'KakobuySheetPreview/1.0' },
+        headers: { Accept: 'text/html', 'User-Agent': 'KakobuySheetbox/1.0' },
         cf: { cacheEverything: true, cacheTtlByStatus: { '200-299': 300, '400-599': 0 } },
-        signal: AbortSignal.timeout(9000)
+        signal: AbortSignal.timeout(saved?4200:11500)
       });
       if(allowMissing && response.status===404)return '';
       if (!response.ok) throw new Error('Catalog returned ' + response.status);
       const html = await response.text();
       if (!html.includes('list-container') && !html.includes('class="product-detail"')) throw new Error('Unexpected catalog page');
       return html;
-    } catch (error) { lastError = error; }
+    } catch (error) { lastError = error;throw error }
+  }
+  try{
+    const html=await Promise.any([loadHost(origin),new Promise((resolve,reject)=>setTimeout(()=>loadHost('https://cnfanshp.com').then(resolve,reject),2000))])
+    if(cache && html && !path.startsWith('/search'))await cache.put(key,new Response(html,{headers:{'Cache-Control':'public,max-age=86400','x-fetched':String(Date.now())}})).catch(()=>{})
+    return html
+  }catch{
+    if(saved)return saved.text()
+
   }
   throw lastError;
 }
