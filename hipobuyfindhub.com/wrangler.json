@@ -1,0 +1,20 @@
+{
+  "name": "hipobuyfindhub-com",
+  "main": "index.js",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": false,
+  "no_bundle": true,
+  "routes": [
+    {
+      "pattern": "hipobuyfindhub.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.hipobuyfindhub.com",
+      "custom_domain": true
+    }
+  ],
+  "build": {
+    "command": "node build.mjs"
+  }
+}
