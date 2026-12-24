@@ -1,0 +1,1 @@
+{"name":"oopbuyfindhub-com","main":"dist/server/index.js","compatibility_date":"2026-06-01","workers_dev":false,"no_bundle":true,"build":{"command":"node build.mjs"},"routes":[{"pattern":"oopbuyfindhub.com","custom_domain":true},{"pattern":"www.oopbuyfindhub.com","custom_domain":true}]}
