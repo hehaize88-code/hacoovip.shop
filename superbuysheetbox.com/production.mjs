@@ -1,6 +1,7 @@
 function discover(path,primary){
  const send=(s,type='text/plain')=>new Response(s,{headers:{'content-type':type+'; charset=utf-8','cache-control':'public, max-age=300','x-content-type-options':'nosniff'}})
  if(path==='/googledec2538cb510c9a8.html')return send('google-site-verification: googledec2538cb510c9a8.html','text/html')
+ if(path==='/BingSiteAuth.xml')return send('<?xml version="1.0"?><users><user>5C3F81E3632C3A1AB9E5CF1F80D171BD</user></users>','application/xml')
  if(path==='/robots.txt')return send('User-agent: *\nAllow: /\nDisallow: /visual-api/\nSitemap: '+primary+'/sitemap.xml\n')
  if(path==='/sitemap.xml'){
  const pages=Object.keys(languages).flatMap(k=>['','spreadsheet/','categories/','image-search/','faq/'].map(s=>k==='en'&&!s?'/':'/'+k+'/'+s))
