@@ -12,6 +12,7 @@ export function path({lang='en',id,view,article,...extra}){
 }
 export function prepare(u){
  if(u.origin!==root&&u.hostname!=='example.test')return Response.redirect(root+u.pathname+u.search,308)
+ if(u.pathname==='/googledec2538cb510c9a8.html')return new Response('google-site-verification: googledec2538cb510c9a8.html',{headers:{'Content-Type':'text/html; charset=utf-8'}})
  if(u.pathname==='/robots.txt')return new Response('User-agent: *\nAllow: /\nSitemap: '+root+'/sitemap.xml\n',{headers:{'content-type':'text/plain; charset=utf-8'}})
  if(u.pathname==='/sitemap.xml'){
  const links=new Set()
