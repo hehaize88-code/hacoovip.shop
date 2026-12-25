@@ -1,0 +1,10 @@
+name = "kakobuytabs-com"
+main = "worker.mjs"
+compatibility_date = "2026-06-01"
+workers_dev = false
+preview_urls = false
+no_bundle = true
+routes = [
+  { pattern = "kakobuytabs.com", custom_domain = true },
+  { pattern = "www.kakobuytabs.com", custom_domain = true }
+]
