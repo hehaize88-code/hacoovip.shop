@@ -1,0 +1,43 @@
+Two USFans finds can appear a few cents apart in USD and finish several euros apart at checkout. The most useful way to explain the difference is to work backwards from the exact option, keeping a separate line for each amount you can verify. Start with one currency and one unit of merchandise.
+
+## Find the amount that stays constant
+
+On a product page, look beside the converted estimate for the original CNY value. Switch the header currency to CNY and compare it with the number on the card. If the underlying amount matches, you have a consistent starting point. The agent can still quote a different amount for a particular variation.
+
+Imagine a listing showing a pair of shorts for 189 CNY. An option with a matching shirt might cost more. Select the shorts alone on the destination page and check the quantity. If the seller uses a two piece minimum or sells multiple pairs in a pack, divide the price by the number of usable units before comparing offers.
+
+## Convert a sample price by hand
+
+Suppose a sample rate table says one US dollar buys 7.20 CNY and one US dollar buys 0.92 EUR. These numbers are deliberately illustrative. For a 189 CNY item, dividing 189 by 7.20 gives 26.25 USD. Multiplying 26.25 by 0.92 gives 24.15 EUR. Both results describe the same merchandise under that table.
+
+If you start from a table quoting how many euros one yuan buys, multiply directly instead. Always read which currency represents one unit. A quick check is to reverse the calculation. Dividing 24.15 by 0.92 and multiplying by 7.20 should return 189, apart from rounding.
+
+The currency menu uses a shared rate table across cards and details. Check its date in the footer. When an update cannot be retrieved, the directory can display an earlier table. A saved browser preference changes the display currency but has no control over the currency or rate applied by an external checkout.
+
+## Reconcile the merchandise lines
+
+Suppose the selected version costs 199 CNY and domestic delivery costs 10 CNY. Your first payment now covers 209 CNY before any separate fees. The original card showed 189. The 20 CNY difference has two causes, each visible before conversion. A different exchange rate alone could never explain why the seller amount changed.
+
+Check whether the domestic delivery charge applies once per order or separately to each product. Two items from one seller may share a charge. Two separate orders may each show a delivery line. Use the actual checkout breakdown and keep a screenshot of the selected options next to it.
+
+## Add the parcel after you know what is shipping
+
+International delivery can cover several products. For a personal budget, you can keep it as a separate parcel expense. If you are splitting costs with someone else, agree on a method before dispatch. Equal shares are simple for similar items. A weight based split may be more informative when one person has a heavy jacket and the other has socks.
+
+For a sample parcel costing 240 CNY with items weighing 1.5 and 0.5 kilograms, proportional shares would be 180 and 60 CNY. That arithmetic describes an arrangement between two people. It says nothing about how the carrier priced the box. A bulky item might affect the total more than its scale weight suggests.
+
+## Compare two agents on equal terms
+
+Use the other agents menu to open the same marketplace ID. Select identical options and the same number of units. Write down the seller amount, domestic delivery, visible service charges and any discounts actually applied. For the international portion, use the same destination and equivalent parcel measurements. Keep optional services consistent.
+
+If one quote includes an incentive for a first order, record a second total without that incentive. This makes the comparison useful for a repeat purchase. Take care with a coupon that applies to one shipping line or requires a minimum spend. A face value only matters if the checkout accepts it for your parcel.
+
+## Check a mixed currency receipt
+You may see a seller subtotal in CNY, an agent payment in USD and a card statement in EUR. Write the three amounts on separate lines. If the payment already includes delivery and a service charge, add those to the seller subtotal before comparing it with the USD figure. Otherwise the difference will look like a much larger conversion cost.
+For a simple illustration, if a charge of 30 USD settles as 28.20 EUR, the effective amount paid per dollar is 0.94 EUR. Compare it with the rate you used for planning on the same date. A separately listed fee belongs on another line unless it was already included in that settlement. Keep the units beside each number. This makes it easier to see whether a difference arose during the merchandise payment, a later international shipment or a separate charge by the payment provider.
+
+## Close the comparison with a receipt
+
+Once payment is complete, record the actual charge in your account currency and any separate conversion fee shown by the payment provider. Keep the receipt date. When a refund arrives later, compare the refunded amount in its original currency first. The converted figure can change between dates.
+
+A finished note can be short. Include the item and SKU, quantity, original price, domestic charge, parcel share, extras, discounts and final amount paid. Next time a card appears cheaper, you will know exactly which parts of the comparison are already supported and which still need a live quote.

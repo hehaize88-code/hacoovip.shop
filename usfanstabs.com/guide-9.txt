@@ -1,0 +1,47 @@
+You check your USFans order and see “delivered.” Nothing has arrived at your home. Look at the destination for that particular shipment before reporting a missing parcel. The seller may have completed the domestic leg to the warehouse while your international parcel has yet to be created.
+
+## Draw a timeline with two destinations
+
+The first journey starts with the seller and ends at the warehouse in China. The second begins after you arrange international delivery. Between them, the warehouse receives the goods, identifies the order, records the item and makes it available for your next decision. Those stages can appear in separate parts of your account.
+
+Write down the order reference, the seller shipment number, the warehouse item reference if shown and the international parcel number when one exists. Leave unknown values blank. A marketplace product ID identifies what you bought and is useful for finding the listing. It cannot tell a carrier where your individual package is.
+
+## Read the last event as a sentence
+
+Ask who recorded the event, what they say happened and where it happened. A label creation event tells you that shipment information exists. An acceptance scan gives you evidence that a carrier recorded physical receipt. A delivery scan at a warehouse ends one journey. It may take additional processing before the item appears in your inventory.
+
+Keep the exact text of a confusing event along with its timestamp and displayed time zone. Two tracking services can show the same event under different dates when they convert time zones differently. Compare locations and event descriptions before assuming that one system has lost an update.
+
+## When the seller shipment says delivered
+
+Open the order line and compare its domestic tracking number with the one in the delivery event. If you ordered several items, check whether the seller split them into separate shipments. One box arriving can leave another item legitimately in transit. Conversely, a single seller shipment might contain multiple order lines.
+
+If the warehouse has not matched the item after the processing window shown by the platform, contact USFans with the order number, domestic tracking reference and delivery time. Ask whether the package has been received and which order line it was assigned to. A warehouse receiving question is more precise than a generic request to find an international parcel.
+
+## When a parcel exists but has no movement
+
+Check that you completed the requested shipping steps and that there is no outstanding account message about payment, address details or packing. Record the parcel creation date separately from the first carrier scan. If a tracking page says it is waiting for the item, ask whether the carrier has collected it and whether another reference covers the first part of transit.
+
+Once the shipment is moving, a long interval between facilities can leave the visible record unchanged. Read the route’s own estimate and support instructions. Avoid using another customer’s delivery time as a deadline. Their destination, dispatch date, parcel type and service may differ from yours.
+
+## Follow a local carrier handoff
+
+Some international services display a second reference when a local delivery partner takes over. Save both numbers. Use the carrier named in the parcel details and its official tracking page. If the new number has no events yet, check whether the handoff is announced or already recorded as complete.
+
+An attempted delivery may require a collection or address confirmation step. Review the instructions in the carrier’s own system. Keep your address and collection details private. If you receive a message asking for unexpected payment, verify the request through a known official channel before taking action.
+
+## Investigate a final delivery discrepancy
+
+If the final carrier marks a parcel delivered to your destination, read the delivery location and any proof provided. Check an agreed collection point, reception desk or locker where appropriate. Confirm that the tracking number belongs to the parcel you expected. With split shipments, it is possible to be looking at yesterday’s delivery.
+
+If the parcel remains missing, contact the carrier and USFans promptly. Keep the case reference, the time you made contact and the next action promised. Ask which evidence is needed and whether any reporting deadline applies. Avoid posting a full tracking screenshot publicly because it can reveal more information than the visible number suggests.
+
+## One order, two international parcels
+Suppose the seller sends a jacket and a belt to the warehouse in the same domestic carton. You send the belt with a later accessories parcel and dispatch the jacket alone. The two products share an early tracking event but have different final journeys. Searching the belt’s domestic number after the jacket arrives will lead back to the warehouse every time.
+Create a record for each outbound parcel with a short contents list. Under the jacket entry put its warehouse item reference, the dispatch date and the local delivery number. Under the accessory entry record the belt and any other items packed with it. When a carrier message arrives, search your records for the last few digits and then verify the full number. This also helps when a carrier sends an update using a local reference you have never seen in the original order.
+
+## Write a message that can be answered
+
+A useful support message might read, “My international parcel shows carrier acceptance on Monday. The last event says it was handed to a local partner, but the local reference is blank. Can you confirm the partner name and local tracking number?” Add the actual parcel reference in the private ticket.
+
+That message identifies the journey, the latest confirmed event and the missing piece. A clear timeline makes it easier for someone else to investigate, especially when an order has passed through several hands.

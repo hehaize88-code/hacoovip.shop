@@ -1,0 +1,43 @@
+A lightweight jacket and a pair of shoes can be surprisingly expensive to send together. The jacket may weigh less than the shoe box, yet adding it can push the package into a deeper carton. To understand a USFans shipping estimate, keep a record of the space your order takes up alongside its weight.
+
+## Make the first quote reproducible
+
+Open the shipping estimator from USFans and enter the destination you expect to use. Record the units beside each field. If you have a weight in grams and the calculator asks for kilograms, divide by 1,000. A 1,350 gram parcel weighs 1.35 kilograms. Entering 1,350 into a kilogram field can make every reasonable route disappear.
+
+Use the package measurements when you have them. A seller’s dimensions may describe the product laid flat, the retail box or a folded garment. A carrier measures an outer parcel. Until the warehouse has packed your order, treat any estimate based on retail dimensions as a planning range.
+
+## See how a small change in depth matters
+
+Consider an illustrative route that uses the larger of actual weight and volume divided by 6,000, with dimensions in centimeters and weight in kilograms. The divisor and rounding rules belong to this example. Check the live line description before applying any formula to a real order.
+
+A box measuring 36 by 26 by 16 centimeters has a volume of 14,976 cubic centimeters. Dividing by 6,000 gives 2.496 kilograms. If the parcel weighs 2.8 kilograms on a scale, its actual weight is the larger figure. Now add a light jacket. Imagine the new package measures 36 by 26 by 24 centimeters and weighs 3.2 kilograms.
+
+The second volume is 22,464 cubic centimeters, giving 3.744 kilograms under the example rule. The scale moved by 400 grams. The larger figure used for pricing moved from 2.8 to 3.744 kilograms. If a line charges in steps, rounding can increase the gap again. This explains why dividing the original quote by the first package weight can underestimate the new total.
+
+## Compare one change at a time
+
+Save the first result with the route name, destination, dimensions, declared item category and selected extras. Change only the depth and run the estimate again. Then restore the original depth and vary the weight. One test shows how sensitive the quote is to volume. The other shows the effect of heavier contents.
+
+A route disappearing from the results is also useful information. Check its limits on the longest edge, total size, actual weight and permitted contents. Keep every item accurately described. If an item category is excluded, compare eligible alternatives or ask USFans support to confirm the available services.
+
+## Read the price beside the conditions
+
+Two routes can show similar prices and have different handoff arrangements, tracking coverage or delivery estimates. Look for the event that starts the delivery estimate. A transit estimate beginning after dispatch cannot tell you when a seller will send a missing item to the warehouse. Record any optional protections and examine what the displayed amount includes.
+
+If a promotion appears, check the final payable figure. A quote can already reflect a discount. Subtracting the same coupon again creates a budget that will fail at checkout. Compare both estimates in one currency and keep the date with the screenshot.
+
+## Decide whether repacking is worthwhile
+
+Ask what the warehouse can measure or change before dispatch. A compact fold might reduce the depth of a soft parcel. Removing a retail box might reduce volume while leaving the shoes more exposed. If the box is part of a gift or necessary to keep a delicate shape intact, include that requirement in your request.
+
+One practical message is, “Please keep the shoe box intact. Can the jacket fit around it without increasing the outer carton height? If a new packing estimate costs extra, please confirm the fee first.” A clear constraint makes the reply useful even when no smaller box is possible.
+
+## Test the next billing step
+Imagine a service that rounds chargeable weight up to the next half kilogram. Under that example rule, a parcel calculated at 3.74 kilograms and another at 3.99 kilograms would both be billed at 4 kilograms. A parcel calculated at 4.01 would move to 4.5 kilograms. If the warehouse can reduce your package by only a few centimeters, which side of that boundary you occupy can determine whether repacking saves anything.
+Use the actual line’s first weight charge and incremental rate when you compare the two outcomes. Some quotes also contain a fixed handling amount that will remain even if the box shrinks. Subtract the revised total from the original total, then subtract any packing charge. If the estimated saving is smaller than the packing fee, keep the more protective arrangement. When the two estimates are nearly equal, ask whether the final figures are measured or still provisional.
+
+## Recheck the final parcel
+
+When packed dimensions become available, repeat the calculation using the actual numbers. Compare the route, chargeable weight, optional services and final currency with your notes. If the total changed, identify which input moved before requesting an explanation. A different carton can explain a higher quote without any change in the published rate.
+
+Keep the final weight and outer measurements after delivery. The next time you buy a similar combination, those figures give you a better starting point than a generic estimate for a pair of shoes. They also tell you which packing choices were worth preserving.

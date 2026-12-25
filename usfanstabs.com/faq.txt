@@ -1,0 +1,24 @@
+How do I open a spreadsheet find in USFans?|Open a product card and use the USFans button. Confirm the item number, selected options and price on the destination page before adding it to your cart.
+Where can I see all products?|Choose Spreadsheet and clear the search and category filters. The number beside the heading is the total for that view. The home page only shows a selection.
+How do I jump to a later page?|Enter a number between one and the last page shown below the grid, then press Enter. Your current search or category stays active.
+Why does a product name end in a number?|Some sellers use short catalog labels. The number in a title may be a sequence number. Use the product ID beside the price to identify the marketplace listing.
+How do I search with a screenshot?|Open the camera icon, select a JPG, PNG or WebP file and compare the closest results. A crop showing one item usually works better than a full screen.
+Can I search a detail photo or a style photo?|Yes. The search compares listing images and indexed variants. Continue the extended scan when a new photo is missing from the initial results.
+What should I do if I find two identical pictures?|Open both records. Compare the marketplace ID, options and included pieces. Different sellers can reuse a photo, and several cards can point to one listing.
+Where is the original price shown?|The product page displays the source price in CNY next to the converted estimate. Select CNY to compare the original amounts across the grid.
+Why does the USFans checkout show another amount?|The selected option, current seller price, domestic delivery and payment conversion may change the amount. Compare the charge breakdown before confirming payment.
+How do I change currency?|Use the currency selector in the header or next to the product price. The browser remembers your choice when local storage is available.
+Does switching language change my selected size?|The language menu carries selected option IDs to the translated page. Check the highlighted values again if the seller has changed the available combinations.
+Why is a brand or model still in its original language?|Brand names, model numbers and size codes stay recognizable so you can match them with the seller page. Descriptions and option labels are translated separately.
+How do I copy a specific Weidian SKU?|Select one value in each required group. Once a matching SKU appears, copy the style link. Check that the destination kept the same selection before ordering.
+Why is the copy button disabled?|An incomplete combination cannot identify one SKU. Select the remaining size, color or version. If a combination is unavailable, change the earlier selection.
+Can I copy a link when no styles appear?|You can copy the item link when one is available. It identifies the whole listing. Choose the final option on the seller or agent page.
+Can I open the same item with another agent?|Open Other buying agents and choose a platform. Compare the item number at the destination and select the correct options there.
+Why is the QC section empty?|Only separately identified inspection photos appear there. A listing without published QC photos can still have seller images in the main gallery.
+What should I check in warehouse pictures?|Start with the size tag, color, quantity and accessories. Request a clear view of any area you cannot assess before arranging international shipping.
+How do I compare clothing sizes?|Measure a similar garment laid flat. Compare its width, length and sleeve measurements with the seller chart using the same units and measuring points.
+Is the item price the delivered cost?|International transport is a separate step. Use the destination, packed dimensions and weight in the current shipping estimate and review any additional charges.
+Can I combine items in one parcel?|Review eligible items in your USFans warehouse. Compare a combined quote with separate quotes using the same destination and protections.
+Which tracking number should I use?|Use the seller shipment reference for delivery to the warehouse and the international parcel reference for delivery to you. A final carrier may issue another local number.
+Where do I request a return?|Open the affected order in your USFans account and contact support promptly. Include the selected variation, order number and relevant photos. Ask about eligibility and fees before dispatch.
+Who can change an order or address?|This independent directory cannot edit orders. Contact USFans through your account with the affected order or parcel reference. Keep personal details out of public comments.
