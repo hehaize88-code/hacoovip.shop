@@ -1,0 +1,1 @@
+{"name":"joyagootabs-com","private":true,"scripts":{"build":"node build.mjs","deploy":"wrangler deploy"}}
