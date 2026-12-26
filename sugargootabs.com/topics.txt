@@ -1,0 +1,69 @@
+Sugargoo buying guides
+How to use a Sugargoo spreadsheet without losing the right listing
+Turn a page of similar finds into a shortlist you can reopen, compare and verify.
+Buying from Weidian with Sugargoo
+Follow one listing from the original item number through variant selection to a warehouse order.
+Sugargoo QC photos and the checks that matter
+Read the label, count the pieces and decide when one more photograph could change your decision.
+Sugargoo shipping calculator and chargeable weight
+Compare two parcel shapes and see how a lighter box can cost more to ship.
+How to choose sizes for shoes and clothing
+Use a familiar pair or garment to judge a seller’s measurements before you select a size.
+How to find a product from a photo
+Search by image, improve a weak match and distinguish similar colors and versions.
+Sugargoo prices and currency conversion
+Separate a converted item price from the cost of getting the order to your door.
+Rehearsal shipping and parcel consolidation on Sugargoo
+Test whether combining orders saves money while protecting fragile pieces.
+How to handle a wrong item or request a return
+Build a clear record of a mismatch and decide what to ask before international dispatch.
+Sugargoo tracking from seller to doorstep
+Follow the two delivery stages and collect useful evidence when a parcel stops moving.
+How do I browse beyond the homepage?
+Open the spreadsheet. The number at the top counts the current results. Enter a page number at the bottom to jump directly to another section.
+Can I search in my language?
+Yes. Choose your language first. Common category words are converted back to the catalog search terms. If a model is missing, try its original spelling.
+Why do several products share a name?
+Some sellers use the same short label for multiple listings. Compare the original Weidian item number and the photos before choosing.
+How do I search with a screenshot?
+Use the camera next to the search field. Upload the screenshot or paste an image from the clipboard. Crop away menus and other products for a closer match.
+Can I paste a photo URL?
+Use a catalog photo address. For a picture hosted elsewhere, save the image and upload the file instead.
+What happens to my uploaded photo?
+Your browser calculates a short visual signature and sends it for comparison. The uploaded file itself stays on your device.
+Does a close image match prove two products are identical?
+No. Sellers may reuse photographs. Check the item number, option description and measurements before relying on a match.
+Where do I change currency?
+Use the selector in the header or beside the product price. Your choice applies to the listing and detail views in this browser.
+Why does the amount differ at checkout?
+The displayed price uses a reference exchange rate. The payment provider may use a different rate, and your variant or shipping costs can change the total.
+Where can I see the exchange rate date?
+Check the date beside the rate provider in the footer. If the live update fails, the last available rate remains in use.
+How do I copy a specific Weidian style?
+Select a picture and complete every required option, including size if offered. Copy the style link when the button becomes available.
+Why is the copy button disabled?
+The selected options do not yet identify a single available SKU. Complete the remaining choices or change an incompatible selection.
+What if the seller page forgets my size?
+Check the picture and option text again. Some apps discard link parameters, so reselect your size before paying.
+Can I open the same item on another agent?
+Open the other agents menu below the main button. Check that the destination shows the same item number and choose the variant again.
+Why are there no style thumbnails?
+Some listings publish only a general gallery. Open the original link for the seller’s current options. Gallery photos alone do not establish a SKU.
+Where are the QC pictures?
+Look below the product options. When no warehouse pictures are provided, check your own warehouse order after arrival.
+Does a warehouse inspection verify authenticity?
+A visual inspection can show visible differences and label details. It cannot certify materials, authenticity or long-term durability.
+How can I check sizing?
+Measure an item that already fits. Compare the same measurement points in centimeters with the chart for the specific style.
+When should I request another photo?
+Ask before shipping if a label is unreadable, a part is missing or one specific measurement would change your decision.
+How do I estimate international shipping?
+Enter the destination, packed weight and outer dimensions in the agent’s estimator. Compare available lines with the same inputs.
+Should I combine all my items?
+Compare a combined quote with separate quotes. A bulky item can increase the chargeable volume or restrict the available routes.
+Can I change an order after purchase?
+Open the order in Sugargoo and contact support promptly. Available actions depend on seller and shipping status.
+What should I do if the wrong color arrives?
+Keep the packaging, save the selected option and attach a clear photo to the order inquiry. Pause the shipment until the mismatch is resolved.
+Why are there two tracking numbers?
+The seller ships to the warehouse first. The international parcel receives its own shipping reference when dispatched.

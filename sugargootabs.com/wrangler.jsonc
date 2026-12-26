@@ -1,0 +1,7 @@
+{
+ "name":"sugargootabs-com",
+ "main":"dist/server/index.js",
+ "compatibility_date":"2026-04-01",
+ "workers_dev":true,
+ "routes":[{"pattern":"sugargootabs.com","custom_domain":true},{"pattern":"www.sugargootabs.com","custom_domain":true}]
+}
