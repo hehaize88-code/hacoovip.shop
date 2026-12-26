@@ -1,0 +1,33 @@
+A sweatshirt priced in yuan can show one dollar amount on a LoveGoBuy spreadsheet and another at payment. The useful question is where the difference entered the calculation. Separating the product, conversion rate, domestic delivery and international parcel makes the difference easier to explain and keeps your budget usable when the exchange rate changes.
+# Set a single comparison currency
+Choose your preferred currency in the header. On a product page, the selector beside the price changes the same setting. If you compare several listings, keep them in the same currency until you have chosen your shortlist. Use CNY to see the original amount before conversion and note the rate date in the footer.
+
+This directory calculates a display estimate from the listed yuan price. A refresh can change the amount even if the product price has stayed constant. If the exchange service is unavailable, the page can retain an earlier rate. The date helps you tell an older estimate from a current one. An agent or payment provider can use a different conversion rate.
+
+Use a small ledger with a column for original currency and another for the amount actually paid. The original figure makes it possible to reproduce your calculation. The settled figure tells you what left your account. Keep refunds and wallet credits on separate lines so you can see where the money returned.
+# Work through a conversion by hand
+Take a hypothetical quote where one US dollar equals 7.20 yuan and one US dollar equals 0.90 euros. These numbers are chosen for simple arithmetic. A garment listed at ¥216 costs 216 divided by 7.20, which gives $30. Multiply $30 by 0.90 and the result is €27.
+
+If you prefer to work directly in euros, the same example implies eight yuan per euro. Dividing 216 by eight gives the same €27. This cross-check is useful when a rate screen gives you the inverse quotation. Write the unit beside every number. A rate quoted as yuan per dollar requires division when changing yuan to dollars.
+
+Now add another item priced at ¥144. The two together cost ¥360, equivalent to $50 or €45 at those sample rates. Adding the original prices first reduces the small discrepancies that come from rounding each converted item to two decimal places. A difference of a few cents can be rounding. A large discrepancy deserves another look.
+# Add the costs that follow the item
+Suppose the domestic delivery charge for both items is ¥18 and a chosen service adds ¥12. The purchase subtotal is now ¥390. At the illustrative rate above, that is about $54.17. If the later international quote is ¥126, the combined amount reaches ¥516, or about $71.67 before any other applicable charges.
+
+A buyer who budgeted only for the two item cards would have expected $50. The extra $21.67 comes from named costs, so changing the currency selector will not remove it. Check which fees are already included in the agent subtotal. If domestic delivery is included in the quoted purchase total, do not add it a second time.
+
+For a shared parcel, agree how to divide delivery charges before you pay. An equal split is easy, while a weight-based split may suit a parcel containing a heavy pair of boots and a light T-shirt. If a large box determines the price, consider comparing the quote with and without that box. Record the rule so everyone can reproduce the result.
+# Diagnose a different checkout price
+First compare the exact option. A listing can show a starting price for an accessory while your selected set costs more. Check the quantity, then compare both screens in yuan if possible. If the yuan amounts differ, investigate the listing, the selected variant and the fees before looking at exchange rates.
+
+If the yuan amounts agree, calculate the effective conversion rate. For example, paying $32 for a ¥216 item implies 6.75 yuan per dollar when no other charges are included. Compare that with the displayed reference rate. If the payment includes a separate fee, remove the fee before attributing the whole difference to currency conversion.
+
+Check whether a discount applies to the item, domestic delivery or a later international parcel. A shipping coupon may leave the product subtotal unchanged. Confirm the eligible service, minimum spend, expiry time and visible deduction. Count only the amount actually applied to your order.
+# Reconcile the order after payment
+Save the payment confirmation with its date, currency and reference. If you add money to a wallet and then spend that balance, distinguish the top-up from the purchase. Counting both as independent expenses doubles the apparent cost. Keep any unused wallet balance visible on its own line.
+
+When the parcel is submitted, add the actual freight payment rather than leaving both the estimate and the payment in your total. Use the final posted amount from your payment provider when available. A refund issued on another day may convert differently, so record the credit you actually received.
+
+The final figure is most useful when it is accompanied by the original assumptions. Keep the number of items, packed weight and services next to the total. You can then compare your next LoveGoBuy order against a similar parcel instead of relying on a remembered price from a single product card.
+# A practical way to compare a coupon
+Consider a shipping voucher worth 30 yuan that applies only to a route costing 190 yuan. A second eligible service costs 155 yuan without a voucher. After the discount the first route still costs 160 yuan. If both cover your contents and provide the features you need, the second option remains cheaper by five yuan. Repeat the comparison in your preferred currency using one reference rate for both amounts. Check the actual checkout screen for any minimum charge or service requirement. A large coupon shown separately can feel more valuable than a smaller final bill, especially when the two screens display different currencies.

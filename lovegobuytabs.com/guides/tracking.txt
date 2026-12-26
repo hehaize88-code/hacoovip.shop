@@ -1,0 +1,33 @@
+A tracking screen says “delivered,” but nothing is at your door. Before reporting a missing LoveGoBuy parcel, check which journey the number belongs to. A seller can complete delivery to the agent warehouse days before an international package even exists. The destination shown on that first delivery record is often the quickest clue.
+# Build a chain of references
+Begin with the LoveGoBuy order reference and the seller item number. The first identifies your purchase with the agent. The second identifies a listing that many people may have bought. Neither one automatically serves as a carrier tracking number. Find the logistics entry linked to that particular order and note who accepted the package.
+
+When the seller sends goods to the warehouse, save the domestic carrier name and tracking number. Once the warehouse records the goods, add the warehouse reference and the number of pieces received. After you submit items for international delivery, add the parcel reference and its international tracking number.
+
+One order may arrive at the warehouse in several deliveries. Several orders can then leave together in one international carton. Draw a line between each warehouse entry and its outgoing parcel in your notes. This makes it easy to answer a basic question later: which parcel was supposed to contain the item you are looking for?
+# Read a domestic delivery scan
+Suppose the seller tracking history ends with a delivery in China. Open the matching warehouse record. Check the item, quantity and date of the last event. The carrier records delivery at its end, while the warehouse still needs to receive, identify and associate the package with your order. The two records can update at different times.
+
+If the warehouse entry remains missing beyond the processing guidance shown in your account, send the agent the order reference, domestic tracking number, carrier and delivery timestamp. Include a screenshot of the final domestic scan. If two packages were sent, identify which one is missing instead of asking about the entire order.
+
+Once the warehouse entry appears, inspect its photographs and resolve any issues before moving on. An item waiting for your shipping selection will not generate international tracking simply because the domestic carrier has marked it delivered.
+# Distinguish a label from movement
+After submitting an international parcel, open its record and read the event wording. “Information received” or “label created” usually describes an electronic message. A physical acceptance scan or departure event provides different evidence. Compare the event history with the route information displayed for your shipment.
+
+If you have a new number but the carrier cannot find it, check every character and confirm the carrier. Some references belong to a logistics partner before the local delivery company receives the data. Follow the tracking link supplied with the parcel. Copying a long reference into the wrong carrier site can look like a lost shipment.
+
+Save the last meaningful movement with its location and time zone if available. Repeated imports of the same electronic event are not multiple departures. When you ask for help, quote the exact event text rather than describing the package as stuck somewhere it may never have reached.
+# Follow a handoff to the local carrier
+International shipments can travel through more than one network. Look for a second number in the parcel record or in a handoff event. Record both numbers and the date they appeared. A local tracking page may show little until the partner has handed over the parcel.
+
+A gap between scans can have several explanations. Use the current route estimate, weekends, holidays and the most recent physical scan to decide when to ask for an update. Avoid applying a delivery time from another buyer who used a different destination or service. The most useful comparison is with the guidance for your exact parcel.
+
+For an address issue or a request for information, open the agent account or the carrier channel you can independently identify. Check the reference there before responding. Keep screenshots private and remove names, phone numbers, addresses and barcodes before sharing a tracking question in a public forum.
+# Investigate a final delivery problem
+If the international carrier reports delivery at your destination, check any proof of delivery, reception desk, parcel locker and the location specified in your delivery preferences. Compare the delivery timestamp with notifications from your building. Ask other household members whether they received the carton.
+
+If it is still missing, contact the final carrier and the agent with both tracking numbers, the parcel reference, the recorded delivery time and what you have checked. Ask for a case reference, the next step and the deadline for any documentation. Preserve the original event history because tracking pages can change as investigations progress.
+
+For a delivered carton with a missing item, check the packing list first. A separate parcel may still be in transit. Photograph the label, outer packaging and received contents before discarding anything. Provide the warehouse reference of the missing piece and the corresponding parcel record. That evidence lets support investigate a packing or delivery issue without confusing it with a seller dispatch problem.
+# What a useful tracking enquiry looks like
+Here is an example you can adapt inside the agent support channel. “My international parcel was submitted on Monday. The shipment record shows carrier acceptance on Wednesday at 14:20, and the last update says it was handed to a partner on Friday. The partner number still shows electronic information only. Could you confirm which carrier has the parcel, whether there is a second local number and when I should request a trace?” Add the actual parcel and tracking references privately. Include the time zone shown in the event history, particularly for journeys that cross several regions. This gives support a concrete handoff to check and a precise question to answer.

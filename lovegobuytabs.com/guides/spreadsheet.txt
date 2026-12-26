@@ -1,0 +1,29 @@
+Two rows both say “Shoes-64.” One costs less, the photographs look familiar, and the first page of results is full of similar white trainers. Before comparing the two prices, establish what each row actually sells. The easiest way to use a LoveGoBuy spreadsheet is to narrow the catalog in three passes. First identify the object, then identify the exact version, and finally compare what each seller includes.
+# Start with a feature you can verify
+A vague query such as “summer haul” describes your plan but tells the catalog very little. Start with a noun that is likely to appear in the title. If you want a navy crewneck with a small stitched emblem, try sweatshirts first. Narrow the results by looking at the neckline and the position of the embroidery. A title can omit both details even when the photograph shows them clearly.
+
+When a search produces surprisingly few results, return to All products and open a category. Sellers use different words for similar products. A zip sweatshirt might appear under jackets, hoodies or sportswear. Search those terms separately. Typing a long phrase containing all three can hide the listing you wanted. Switch to the photo search if the best clue is a shape or a print.
+
+The total printed above the grid belongs to your current view. A filtered category has its own total, and a keyword can reduce it further. Clear your query to return to the full spreadsheet. At the bottom, type a page number and press Enter. This is useful for sampling older entries without clicking through every page.
+# Keep the identity of the item separate from the row
+Open two candidates in separate tabs. Read the item number beneath each title. The address of a directory page identifies the catalog entry, while the displayed Weidian number identifies the seller listing. Two directory entries with different addresses can lead to the same seller page. If the Weidian numbers match, check whether you are simply looking at different photos of one listing.
+
+A different item number deserves a fresh check even when the cover is identical. Sellers can share photographs, and some covers show a whole range of variations. A collage of six shirts does not promise a pack of six. Look at the option names for words such as single, set, top or bottoms. Confirm the quantity on the destination page before comparing prices.
+
+Save the detail link and item number together. A bookmark to page 18 is a poor record of an individual product because new arrivals can move it to page 19. A useful note reads “Navy crewneck, small chest emblem, size L, second option, check cuff.” Add the number and a screenshot of the selected tile. This makes it possible to find the right version after a seller rearranges the options.
+# Compare two genuinely equivalent offers
+Imagine two listings for trousers. A costs ¥145 for a single pair and lists a domestic delivery fee of ¥12. B costs ¥159 and includes domestic delivery. The difference before international shipping is ¥2. If B supplies a size chart with a measured inseam and A shows only a model photograph, that information may matter more than the small saving.
+
+Now change one detail. Suppose the ¥145 tile is a shorter version and the regular length costs ¥175. Your comparison is now ¥187 against ¥159. This is why the price shown beside a cover is a starting point. Reopen each exact option, set the same quantity and record the current price in one currency. Keep international shipping as a separate estimate until you know the packed size.
+
+For shoes, decide whether the box is important. For a bag, check whether the pictured strap is included. For a hoodie, compare lining and fabric weight when specified. A lower price can reflect a different product configuration, and each of those differences can change the package you receive.
+# Read photos in the right order
+Use the cover to decide whether the object is worth opening. Use a second view to verify a distinguishing detail, such as a pocket shape or a seam. Then open the style thumbnail to confirm that the option is the one you intended. If a separate QC section exists, compare it with the exact version rather than treating any warehouse picture as evidence for every option.
+
+An empty inspection section means there is no separate inspection image to show here. It tells you nothing about condition. If a detail is essential, ask the agent whether it can be photographed or measured before you make a shipping decision.
+# Finish with a shortlist that survives a price change
+Keep your first choice and one backup. For each, write down the seller item number, exact option, the measurement that matters most, the current subtotal and the question that remains open. Give the backup a reason to exist. It might offer a clearer size chart or a smaller package. Five copies of the same seller link give you little protection against a stock change.
+
+Open the chosen item on LoveGoBuy and repeat the comparison with the live selection. If the item number, quantity and options all agree, you can move to the agent checkout. If the option is missing, use your saved evidence to ask a precise question or move to the backup. That final check is usually faster than sorting out the wrong version after it reaches the warehouse.
+# A test for a misleading bargain
+Try this exercise on the next product you save. Hide both prices and explain which listing you prefer in one sentence. Perhaps one shows the inside of the bag and specifies the strap length. Perhaps the other has the only color you would actually wear. Now reveal the prices and ask how much that difference is worth to you. If the cheaper listing cannot meet a requirement, remove it from the comparison. If both qualify, compare the same variant on each destination page one last time. You have turned a grid of unrelated prices into a choice between two specific offers, with a clear reason to pick one.

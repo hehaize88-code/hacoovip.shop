@@ -1,0 +1,1 @@
+{"name":"lovegobuytabs-com","main":"dist/server/index.js","compatibility_date":"2026-05-01","workers_dev":false,"preview_urls":false,"no_bundle":true,"routes":[{"pattern":"lovegobuytabs.com","custom_domain":true},{"pattern":"www.lovegobuytabs.com","custom_domain":true}],"build":{"command":"npm run build"}}

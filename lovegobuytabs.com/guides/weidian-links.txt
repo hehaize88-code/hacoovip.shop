@@ -1,0 +1,33 @@
+A Weidian link can identify a listing with dozens of possible purchases. A buyer who wants a black sweatshirt in medium and another who wants a grey sweatshirt in large may start with the same link. The important step in buying through LoveGoBuy is carrying enough information across that handoff to tell those two orders apart.
+# Recognize the numbers on each page
+Start on a product detail page. The number near the title is the seller item ID when the source provides one. Look for the same digits after itemID in the Weidian address. A shorter number in the spreadsheet page address is used for browsing this directory. Copying that shorter number into an agent search can take you nowhere.
+
+A SKU identifies a specific purchasable combination within the listing. A style name is a human-readable clue about that combination. You may see a tile named “03” alongside a size menu with six choices. Selecting tile 03 alone leaves six possible combinations. Choose a size as well before looking for a single SKU.
+
+Some sellers sell one item with no options. In that case, copying the product link is sufficient. Other sellers set up separate listings for each color. Follow the link that belongs to the selected style and check its photo. If an option has no verifiable identifier, keep the general product link and select the variant by hand.
+# Send the listing to LoveGoBuy
+Use the main purchase button on the product page. On the destination, compare the listing photo, the item number if visible and the available choices. If you are asked to sign in, finish that step on LoveGoBuy. Reopen the product link afterward if the sign-in page drops you on the homepage.
+
+If the direct button opens an empty page, copy the original Weidian link and paste it into the product search on LoveGoBuy. Use the complete address, including the numbers after the question mark. When copying from a chat application, remove any explanatory text and trailing punctuation. A sentence ending with a period can accidentally become part of the URL.
+
+A page that loads but reports an unavailable option calls for a different response. Check the seller listing for a stock change. If the product or shipping route is restricted, ask the agent about eligibility before committing funds. A working web address alone cannot establish that an item can be purchased or transported.
+# Confirm a combination before paying
+Suppose you have chosen a green jacket marked 04 and size L. Click the green thumbnail, check the enlarged picture and select L in the size group. When the copy control changes to a style link, copy it. Keep the original option text in your notes along with the screenshot. This is especially useful when the seller gives two greens nearly identical translated names.
+
+Some apps remove parameters or ignore the selected SKU when opening a link. After following it, inspect which tiles are highlighted. If nothing is selected, choose the style and size again. Never assume that landing on the correct cover photo means the right combination was added to your cart.
+
+Check the cart row itself. A cart may combine identical items or retain an earlier size from a previous visit. Match the quantity, option label and subtotal with your notes. If you need two sizes of one style, add them separately and verify that both rows appear with the intended quantities.
+# Know what the agent has received
+After submitting the order, save the LoveGoBuy order reference. That reference is useful for conversations about payment and purchase status. The seller item number continues to identify the listing. Keep both, because a customer service representative may need to distinguish two orders of the same product placed on different dates.
+
+The first delivery normally brings the item from the seller to the agent warehouse. A domestic delivery scan is not confirmation that your international parcel is in transit. Wait until the correct warehouse entry appears. One purchase containing several products may produce several entries as different sellers dispatch their stock.
+
+Open the photographs tied to the order and compare the colors, tags and quantities against the evidence from checkout. If a tag is unreadable, request a closer image while the item is still in the warehouse. Include the order reference and specify which part you need to see.
+# When a shared link opens the wrong item
+Compare the seller number in the original address with the one you saved. If the numbers differ, return to the product page and copy the link again. If they match but the product has changed, a seller may have edited the listing. Save the new screen alongside the order confirmation and ask the agent which version can actually be supplied.
+
+For a missing size, send a message such as “Please confirm whether style 04 in green is available in L. If it is unavailable, please contact me before buying another size.” That wording separates a request for information from consent to substitute an item. Include the option image when possible.
+
+Once the received item matches the order, check the available international delivery choices and the total payable for the parcel. Keep the parcel reference beside the original order number. Together those records let you follow the purchase from the seller listing to your own delivery without depending on a single link that may change.
+# Sharing an order with a friend
+Send the seller link on a line of its own, followed by a short description of what should be selected. Include the original label as well as your translation if they differ. A useful handoff reads “Option 03, dark green with white stitching, size L, one piece. Please send me the selected cart row before ordering.” Check that the screenshot shows the quantity control as well as the product title. If two people want different combinations from the same listing, give each one a separate line in your message. This small habit makes it much easier to tell whose item arrived when the warehouse posts two nearly identical pictures.

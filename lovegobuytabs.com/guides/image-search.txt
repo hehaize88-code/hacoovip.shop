@@ -1,0 +1,31 @@
+A screenshot of a shoe on a crowded shelf gives a search engine several competing clues. The shoe may occupy a quarter of the image, while the shelf, price label and surrounding boxes fill the rest. If your first LoveGoBuy image search returns a row of boxes, try changing the question you are asking with the crop.
+# Make two useful versions of the same photograph
+Keep an untouched copy first. Crop the working version close to the product while leaving the entire outline visible. A sneaker needs both the heel and toe. A shoulder bag needs enough of the strap to show how it attaches. Remove app controls, chat bubbles and black bars. If the screenshot contains personal details, remove those before using it anywhere.
+
+For the second version, focus on a distinctive region. On a jacket this might be a diagonal pocket and its surrounding stitching. On a sneaker it might be the junction between the heel counter and the sole. Leave enough surrounding material to indicate where that detail sits. A tiny crop of a black zipper alone can resemble thousands of unrelated objects.
+
+Try the full object first and the detail second. Each view answers a different question. The first helps identify matching silhouettes. The second can separate visually similar versions that share the same overall shape. Preserve the original orientation on the first attempt, especially if you are matching a photograph you downloaded from a listing.
+# Understand what a visual result represents
+Use the camera beside the search field. Upload an image, drop a file into the search area or paste an image from your clipboard. A local photo is reduced to a numerical description of patterns, edges, color and proportions for comparison. The closest match may be a secondary gallery photo or a seller option instead of the cover you saw in the directory.
+
+An exact image URL is useful when you still have the original product photograph online. Paste the image address in the URL field. A product page address usually points to HTML containing many pictures, so it cannot identify which photograph you meant. When a social network has created a new address for a copied image, save that image and use the upload control instead.
+
+The quick search compares the prepared image index. New products, updated photos and additional options may take a deeper scan. The search page includes a control for checking the remaining listings. Leave the page open during this step. Watch the checked count and unavailable count separately. A temporary failure to read a seller page leaves uncertainty about its contents.
+# Work through a crowded result set
+Imagine you are looking for a dark navy sweatshirt with a square woven label above the hem. The first search returns black sweatshirts, navy trousers and several flat photographs of dark fabric. Start by comparing the position of the collar and sleeve openings. Open promising items and look for the hem label in the gallery. Discard products that have the right color but a different cut.
+
+Now try the crop containing the label and a stretch of the hem. If the same product appears near the top of both result sets, examine its styles. The matching photograph may be attached to a color that is not selected by default. Tap the correct tile and verify the option name before moving to LoveGoBuy.
+
+Visually identical seller photos can point to different item numbers. Compare the size chart, material description and exact option on the destination page. A match establishes a relationship between two pictures. It cannot verify who made an item, the reliability of a seller or whether a particular size remains in stock.
+# Troubleshoot the difficult images
+For a collage, crop each panel separately. A grid of twelve color options has a strong pattern of straight lines. Searching the whole grid can return other collages with similar spacing. If the goal is to find that exact catalogue grid, keep it intact for one attempt and crop the desired panel for the next.
+
+For a mirror photograph, a reversed view may help if the seller photographed the opposite side. Pay attention to asymmetric details such as a single pocket. A reversed logo is a reason to verify the original picture before inferring anything about the actual product. For a heavily filtered photograph, look for a second image in ordinary lighting instead of repeatedly increasing contrast.
+
+For a very small thumbnail, seek the largest available source. Enlarging compressed pixels cannot recover a missing seam or text. A clear image from a different angle is often more useful than a larger version of the same blurred screenshot.
+# Move from a match to a decision
+Save the best two candidates with their item numbers and the angle that matched. Check at least one view you did not use for searching. A bag that looks identical from the front may have a different back pocket, base or strap fastening. An independent second angle is a simple way to test your first impression.
+
+If neither candidate survives, switch to text search using a short category word and compare the results manually. When you do find a match, save the exact style and size. Reopen the purchase page and check those options again. This last step turns a promising visual match into a specific item you can evaluate before ordering.
+# A reproducible way to check a result
+Try uploading a photograph you can already identify. Open a detail gallery, choose the second image and record the item number before saving the photo. Search for the untouched file. Check whether the same number appears among the results and whether the matching photo opens when you follow it. Now repeat the search with a tight crop. The ordering can change because you removed some of the original visual information. If the first search works but the crop does not, keep a little more background next time. If even the original fails, try its direct image address or continue the scan to check for a recent addition.

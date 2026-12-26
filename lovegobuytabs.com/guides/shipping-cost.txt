@@ -1,0 +1,33 @@
+A pair of shoes weighs 1.2 kg on a scale. The parcel containing it can be quoted at more than twice that weight. The difference often comes from the space occupied by the box. To understand a LoveGoBuy shipping estimate, keep the scale reading, external dimensions and charging rules on separate lines until you know which delivery service you are comparing.
+# Begin with the packed parcel
+An item weight might include a retail box, or it might describe only the item. A shipment adds an outer carton, wrapping, tape and any requested protection. Ask which figure you are looking at before typing it into a shipping calculator. If you have only the item weight, label your calculation provisional.
+
+For dimensions, use the longest external length, width and height of the finished parcel. Measure in the units requested by the calculator. A bulging soft package can occupy more space than its flat sides suggest. A folded sweatshirt measured on a table does not establish the height of the sealed box it will travel in.
+
+Enter the actual destination and the correct item category. A quote for another country or a route that does not accept the contents is of little use. Read any size limits before comparing fees. A large carton can exceed a length limit even if the weight is well below the maximum.
+# Calculate volume with a stated assumption
+Suppose a parcel measures 40 by 30 by 20 cm and weighs 2.4 kg on the scale. Multiplying the dimensions gives 24,000 cubic centimeters. For an illustrative service using a divisor of 6,000 cubic centimeters per kilogram, the volumetric weight is 4 kg. If that service bills the higher of the two weights, 4 kg is the starting figure before rounding.
+
+A second hypothetical service uses a divisor of 5,000. The same carton now produces 4.8 kg of volumetric weight. If it rounds up to the next half kilogram, the billing weight becomes 5 kg. These divisors and rounding steps are examples for doing the arithmetic. Use the actual route description when estimating a real parcel.
+
+Another option may charge by scale weight within stated size limits. In that case, calculating a volumetric price for it could make a good option look expensive. Read the basis of the charge first. Compare the final amount shown for the same contents and destination across the eligible routes.
+# Find out which dimension matters most
+Return to the 40 by 30 by 20 cm example. A packaging change that reduces height to 15 cm brings volume to 18,000 cubic centimeters. Using the example divisor of 6,000 gives 3 kg. The parcel still weighs 2.4 kg on the scale, so the smaller box reduces the assumed billing weight by a kilogram.
+
+Now imagine the parcel weighs 3.9 kg instead. The same reduction in height changes the larger of the two weights from 4 kg to 3.9 kg. With half-kilogram rounding, both versions may be billed at 4 kg. Paying extra for smaller packaging could then leave the freight charge unchanged.
+
+This is a useful test before requesting repacking. Calculate the new billing step you would need to reach, then ask whether the proposed change could plausibly get there. Keep the protection needed by fragile parts. A lower shipping estimate does not help if an unprotected item arrives damaged.
+# Read a rate table without double counting
+Some quotes show a first weight charge and a smaller charge for each additional increment. Suppose a fictional tariff charges 70 units for the first 500 g and 18 units for each additional 500 g. A parcel billed at 2 kg has four half-kilogram increments. The first is already included, so the calculation is 70 plus three times 18, or 124 units.
+
+If a quote already includes the first charge and every increment, do not add them again. Keep optional packing, insurance, destination surcharges and other listed charges in separate columns. Record whether each one is already included. Check the current conditions for any charges that may arise on arrival.
+
+Two offers with different delivery estimates may include different tracking or compensation arrangements. Read the restrictions for the actual contents. Decide how much extra you would pay for a feature you will use before being distracted by a small difference in headline price.
+# Update the estimate when the warehouse has better information
+Save the initial assumptions, including destination, date, dimensions, weight and currency. Once the warehouse provides a packed measurement or a more precise quote, replace the uncertain figures. If the price changes substantially, compare the inputs before concluding that the rate changed. A few extra centimeters or a different service can explain much of the movement.
+
+For a shipment with several products, also ask what happens if the bulkiest item travels separately. Compare the complete two-parcel total with the combined amount. Include both first charges and any duplicated packing fees. The smaller of the two boxes alone is never the right comparison.
+
+Before submitting, check that the amount payable matches the route, declared contents and services you selected. Keep the quote and actual payment together. On your next order, that pair of records will show which assumptions were reliable and where you need a wider estimate.
+# A quick check at the rounding boundary
+Suppose a route charges for every started 500 g and your packed scale weight is 2.51 kg. If scale weight controls the price, the next billing step is 3 kg. Reducing weight by 30 g might bring it into the 2.5 kg step. Now repeat the calculation with a volumetric weight of 2.7 kg and a route that uses the greater value. Removing 30 g from the contents will leave that parcel at the same 3 kg step. Before paying for a packaging change, identify the controlling figure and the threshold you need to cross. Ask for a fresh quote if the parcel sits close to that threshold.
