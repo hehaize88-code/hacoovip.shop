@@ -225,10 +225,10 @@ export async function translateReading(){
 }
 
 export function bindIssue(){
- const path=location.pathname.split('/').filter(Boolean)
+ const path=location.pathname.split('/').filter(Boolean);if(!document.documentElement.lang.startsWith('en'))path.shift()
  const anchors=document.querySelectorAll('header nav a')
  for(const a of anchors){
-   if((new URL(a.href).pathname.split('/')[2]||'')===(path[1]==='product'?'spreadsheet':path[1]||''))a.setAttribute('aria-current','page')
+   if((new URL(a.href).pathname.split('/').filter(Boolean)[document.documentElement.lang==='en'?0:1]||'')===(path[0]==='product'?'spreadsheet':path[0]||''))a.setAttribute('aria-current','page')
  }
  const slides=[...document.querySelectorAll('.frame')]
  let current=0

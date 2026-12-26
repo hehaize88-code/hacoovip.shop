@@ -18,4 +18,4 @@ function prepare(u){
  if(/^\/en(\/|$)/.test(path))return Response.redirect(host58+(path.slice(3)||'/')+u.search,308)
  if(!path.endsWith('/')&&!path.includes('.'))return Response.redirect(host58+path+'/'+u.search,308)
 }
-const trackingId=''
+const trackingId='G-PTDTD4VQDB'
