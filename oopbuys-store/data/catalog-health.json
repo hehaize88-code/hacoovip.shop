@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T09:49:35.005Z",
+  "generatedAt": "2026-12-27T10:09:48.143Z",
   "monitor": {
     "schedule": "Daily at 03:17 UTC",
     "requestMethod": "GET",
@@ -25,7 +25,7 @@
     "source": "European Central Bank euro reference rates",
     "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
     "sourcePublishedAt": "2026-12-24",
-    "fetchedAt": "2026-12-26T09:49:28.216Z",
+    "fetchedAt": "2026-12-27T10:09:33.293Z",
     "calculation": "CNY per EUR divided by USD per EUR",
     "notice": "Reference rate for informational estimates only; it is not a checkout or transaction rate."
   },
@@ -37,8 +37,8 @@
       "finalUrl": "https://www.cnfanshp.com/AllProducts/5974.html",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:28.216Z",
-      "lastSuccessAt": "2026-12-26T09:49:28.216Z",
+      "checkedAt": "2026-12-27T10:09:33.293Z",
+      "lastSuccessAt": "2026-12-27T10:09:33.293Z",
       "consecutiveFailures": 0,
       "sourceAmountCny": 140,
       "usdEstimate": 20.96,
@@ -51,8 +51,8 @@
       "finalUrl": "https://www.cnfanshp.com/AllProducts/5976.html",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:28.218Z",
-      "lastSuccessAt": "2026-12-26T09:49:28.218Z",
+      "checkedAt": "2026-12-27T10:09:33.295Z",
+      "lastSuccessAt": "2026-12-27T10:09:33.295Z",
       "consecutiveFailures": 0,
       "sourceAmountCny": 215,
       "usdEstimate": 32.19,
@@ -65,8 +65,8 @@
       "finalUrl": "https://www.cnfanshp.com/AllProducts/5981.html",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:28.219Z",
-      "lastSuccessAt": "2026-12-26T09:49:28.219Z",
+      "checkedAt": "2026-12-27T10:09:33.296Z",
+      "lastSuccessAt": "2026-12-27T10:09:33.296Z",
       "consecutiveFailures": 0,
       "sourceAmountCny": 298,
       "usdEstimate": 44.62,
@@ -79,8 +79,8 @@
       "finalUrl": "https://www.cnfanshp.com/AllProducts/5983.html",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:28.220Z",
-      "lastSuccessAt": "2026-12-26T09:49:28.220Z",
+      "checkedAt": "2026-12-27T10:09:33.297Z",
+      "lastSuccessAt": "2026-12-27T10:09:33.297Z",
       "consecutiveFailures": 0,
       "sourceAmountCny": 249,
       "usdEstimate": 37.28,
@@ -93,8 +93,8 @@
       "finalUrl": "https://www.cnfanshp.com/AllProducts/5971.html",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:28.221Z",
-      "lastSuccessAt": "2026-12-26T09:49:28.221Z",
+      "checkedAt": "2026-12-27T10:09:33.298Z",
+      "lastSuccessAt": "2026-12-27T10:09:33.298Z",
       "consecutiveFailures": 0,
       "sourceAmountCny": 89,
       "usdEstimate": 13.33,
@@ -107,8 +107,8 @@
       "finalUrl": "https://www.cnfanshp.com/AllProducts/5952.html",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:28.222Z",
-      "lastSuccessAt": "2026-12-26T09:49:28.222Z",
+      "checkedAt": "2026-12-27T10:09:33.298Z",
+      "lastSuccessAt": "2026-12-27T10:09:33.298Z",
       "consecutiveFailures": 0,
       "sourceAmountCny": 520,
       "usdEstimate": 77.85,
@@ -121,8 +121,8 @@
       "finalUrl": "https://www.cnfanshp.com/AllProducts/5822.html",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:28.223Z",
-      "lastSuccessAt": "2026-12-26T09:49:28.223Z",
+      "checkedAt": "2026-12-27T10:09:33.299Z",
+      "lastSuccessAt": "2026-12-27T10:09:33.299Z",
       "consecutiveFailures": 0,
       "sourceAmountCny": 75,
       "usdEstimate": 11.23,
@@ -135,8 +135,8 @@
       "finalUrl": "https://www.cnfanshp.com/AllProducts/5850.html",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:28.224Z",
-      "lastSuccessAt": "2026-12-26T09:49:28.224Z",
+      "checkedAt": "2026-12-27T10:09:33.300Z",
+      "lastSuccessAt": "2026-12-27T10:09:33.300Z",
       "consecutiveFailures": 0,
       "sourceAmountCny": 88,
       "usdEstimate": 13.18,
@@ -150,8 +150,8 @@
       "finalUrl": "https://www.cnfanshp.com/AllProducts/",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:30.801Z",
-      "lastSuccessAt": "2026-12-26T09:49:30.801Z",
+      "checkedAt": "2026-12-27T10:09:39.017Z",
+      "lastSuccessAt": "2026-12-27T10:09:39.017Z",
       "consecutiveFailures": 0
     },
     {
@@ -160,8 +160,8 @@
       "finalUrl": "https://www.cnfanshp.com/shoes/",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:30.802Z",
-      "lastSuccessAt": "2026-12-26T09:49:30.802Z",
+      "checkedAt": "2026-12-27T10:09:39.017Z",
+      "lastSuccessAt": "2026-12-27T10:09:39.017Z",
       "consecutiveFailures": 0
     },
     {
@@ -170,8 +170,8 @@
       "finalUrl": "https://www.cnfanshp.com/hoodies-sweaters/",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:30.802Z",
-      "lastSuccessAt": "2026-12-26T09:49:30.802Z",
+      "checkedAt": "2026-12-27T10:09:39.018Z",
+      "lastSuccessAt": "2026-12-27T10:09:39.018Z",
       "consecutiveFailures": 0
     },
     {
@@ -180,8 +180,8 @@
       "finalUrl": "https://www.cnfanshp.com/t-shirts/",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:30.802Z",
-      "lastSuccessAt": "2026-12-26T09:49:30.802Z",
+      "checkedAt": "2026-12-27T10:09:39.018Z",
+      "lastSuccessAt": "2026-12-27T10:09:39.018Z",
       "consecutiveFailures": 0
     },
     {
@@ -190,8 +190,8 @@
       "finalUrl": "https://www.cnfanshp.com/jackets/",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:30.802Z",
-      "lastSuccessAt": "2026-12-26T09:49:30.802Z",
+      "checkedAt": "2026-12-27T10:09:39.018Z",
+      "lastSuccessAt": "2026-12-27T10:09:39.018Z",
       "consecutiveFailures": 0
     },
     {
@@ -200,8 +200,8 @@
       "finalUrl": "https://www.cnfanshp.com/pants-shorts/",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:30.802Z",
-      "lastSuccessAt": "2026-12-26T09:49:30.802Z",
+      "checkedAt": "2026-12-27T10:09:39.018Z",
+      "lastSuccessAt": "2026-12-27T10:09:39.018Z",
       "consecutiveFailures": 0
     },
     {
@@ -210,8 +210,8 @@
       "finalUrl": "https://www.cnfanshp.com/headwear/",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:30.802Z",
-      "lastSuccessAt": "2026-12-26T09:49:30.802Z",
+      "checkedAt": "2026-12-27T10:09:39.018Z",
+      "lastSuccessAt": "2026-12-27T10:09:39.018Z",
       "consecutiveFailures": 0
     },
     {
@@ -220,8 +220,8 @@
       "finalUrl": "https://www.cnfanshp.com/accessories/",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:30.802Z",
-      "lastSuccessAt": "2026-12-26T09:49:30.802Z",
+      "checkedAt": "2026-12-27T10:09:39.018Z",
+      "lastSuccessAt": "2026-12-27T10:09:39.018Z",
       "consecutiveFailures": 0
     },
     {
@@ -230,8 +230,8 @@
       "finalUrl": "https://www.cnfanshp.com/Jersey/",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:30.803Z",
-      "lastSuccessAt": "2026-12-26T09:49:30.803Z",
+      "checkedAt": "2026-12-27T10:09:39.019Z",
+      "lastSuccessAt": "2026-12-27T10:09:39.019Z",
       "consecutiveFailures": 0
     },
     {
@@ -240,8 +240,8 @@
       "finalUrl": "https://www.cnfanshp.com/electronics/",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:30.804Z",
-      "lastSuccessAt": "2026-12-26T09:49:30.804Z",
+      "checkedAt": "2026-12-27T10:09:39.020Z",
+      "lastSuccessAt": "2026-12-27T10:09:39.020Z",
       "consecutiveFailures": 0
     },
     {
@@ -250,8 +250,8 @@
       "finalUrl": "https://www.cnfanshp.com/other-stuff/",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:30.805Z",
-      "lastSuccessAt": "2026-12-26T09:49:30.805Z",
+      "checkedAt": "2026-12-27T10:09:39.021Z",
+      "lastSuccessAt": "2026-12-27T10:09:39.021Z",
       "consecutiveFailures": 0
     },
     {
@@ -260,8 +260,8 @@
       "finalUrl": "https://www.cnfanshp.com/search.html?keywords=shoes&channelid=2&method=1",
       "httpStatus": 200,
       "state": "active",
-      "checkedAt": "2026-12-26T09:49:30.806Z",
-      "lastSuccessAt": "2026-12-26T09:49:30.806Z",
+      "checkedAt": "2026-12-27T10:09:39.022Z",
+      "lastSuccessAt": "2026-12-27T10:09:39.022Z",
       "consecutiveFailures": 0
     }
   ]
