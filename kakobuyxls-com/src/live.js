@@ -27,3 +27,25 @@ function seoPage(page,l,part,id,sp,status){
  if(!exclude&&status===200)head+='<script type="application/ld+json">'+js(structured)+'</script>'
  return new Response(page.replace('</head>',head+'</head>').replace('href="/en/"','href="/"'),{status,headers:{'content-type':'text/html;charset=utf-8','X-Robots-Tag':exclude?'noindex, follow':'index, follow, max-image-preview:large','Cache-Control':'public, max-age=60'}})
 }
+
+async function edgeHome(req,ctx){
+ const u=new URL(req.url)
+ if(!ctx||typeof caches==='undefined'||req.method!=='GET'||u.protocol!=='https:'||u.hostname!=='kakobuyxls.com'||u.search||!(u.pathname==='/'||langs.some(l=>l!=='en'&&u.pathname==='/'+l+'/')))return render(req)
+ const cache=caches.default,key=req.url+'?edge=home-v1'
+ const prior=await cache.match(key).catch(()=>null)
+ async function refresh(){
+  const page=await render(req)
+  if(page.status===200){
+   const copy=page.clone()
+   copy.headers.set('Cache-Control','public,max-age=86400')
+   copy.headers.set('X-Rendered',String(Date.now()))
+   await cache.put(key,copy).catch(()=>{})
+  }
+  return page
+ }
+ if(!prior)return refresh()
+ if(Date.now()-Number(prior.headers.get('X-Rendered'))>300000)ctx.waitUntil(refresh().catch(()=>{}))
+ const page=new Response(prior.body,prior)
+ page.headers.set('Cache-Control','public,max-age=60')
+ return page
+}
