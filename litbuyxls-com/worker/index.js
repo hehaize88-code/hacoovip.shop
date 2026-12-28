@@ -2259,7 +2259,7 @@ async function render(request,ctx){
  const feed=await liveFront(ctx),local=await translateLabels([...feed.rows,...feed.fresh].map(r=>r.name),l)
  const localized=r=>({...r,name:local(r.name)})
  results=feed.rows.map(localized)
- title=l==='en'?'LitBuy Spreadsheet 2027 – Finds, QC Photos & Product Links':title
+ title=l==='en'?'LitBuy Spreadsheet – Finds, QC & Prices':title
  main=front({t,l,base,money,faqs,rows:results,fresh:feed.fresh.map(localized),n:productIds.length,z})
  }else if(isSheet){
  const cache=globalThis.caches?.default
