@@ -15,6 +15,7 @@ async function render(request){
  const l=langs.includes(lang)?lang:'en',base='/'+l+'/',t=ui(l)
  const html=(s,code=200)=>seoPage(s,l,part,id,sp,code)
  if(url.hostname==='www.kakobuyxls.com'||url.protocol==='http:')return Response.redirect(root+path+url.search,308)
+ if(path==='/BingSiteAuth.xml')return new Response('<?xml version="1.0" encoding="utf-8"?><users><user>5C3F81E3632C3A1AB9E5CF1F80D171BD</user></users>',{headers:{'Content-Type':'application/xml; charset=utf-8'}})
  if(path==="/googledec2538cb510c9a8.html")return new Response("google-site-verification: googledec2538cb510c9a8.html")
  if(path==='/robots.txt')return new Response('User-agent: *\nAllow: /\nSitemap: '+root+'/sitemap.xml\n',{headers:{'Content-Type':'text/plain; charset=utf-8'}})
  if(path.startsWith('/sitemap'))return mapK(path)

@@ -19,7 +19,7 @@ function seoPage(page,l,part,id,sp,status){
  const url=root+canonicalPath(l,path)+suffix,exclude=status!==200||part==='my-list'||sp.has('q')||sp.has('sort')
  let head='<link rel="canonical" href="'+url+'">'+[...langs,'x-default'].map(c=>'<link rel="alternate" hreflang="'+c+'" href="'+root+canonicalPath(c==='x-default'?'en':c,path)+suffix+'">').join('')
  if(gaCode)head+='<script async src="https://www.googletagmanager.com/gtag/js?id='+gaCode+'"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","'+gaCode+'");</script>'
- head+=verification
+ page=page.replace('<head>','<head>'+verification)
  const structured={'@context':'https://schema.org','@type':!part?'WebSite':part==='guides'&&id?'Article':part==='faq'?'FAQPage':'WebPage',name:page.match(/<title>(.*?)<\/title>/)?.[1],url,inLanguage:l}
  if(!part)structured.potentialAction={'@type':'SearchAction',target:root+'/'+l+'/finds/?q={search_term_string}','query-input':'required name=search_term_string'}
  if(part==='faq'){const t=ui(l);structured.mainEntity=Array.from({length:22},(_,i)=>({'@type':'Question',name:t['q'+(i+1)],acceptedAnswer:{'@type':'Answer',text:t['a'+(i+1)]}}))}
