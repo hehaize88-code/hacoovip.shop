@@ -40,7 +40,7 @@ function categoriesFrom(html) {
   return [...html.matchAll(/window\.location\.href='\/([a-z0-9-]+)\/'">\s*<span class="btn-text">([^<]+)</g)].map(m => ({id:m[1], name:clean(m[2])}));
 }
 
-function parseCards(html) {
+export function parseCards(html) {
   return html.split(/<div class="product-card\b/).slice(1).map(card => ({
     id: card.match(/data-id="(\d+)"/)?.[1],
     name: clean(card.match(/class="product-name">([\s\S]*?)<\/h3>/)?.[1]),

@@ -120,3 +120,10 @@ $('compareAgents').onclick=()=>{
 }
 })()
 
+
+document.getElementById('palette')?.addEventListener('click',e=>{
+ const a=e.target.closest('a[href]')
+ if(!a||a.target||a.origin!==location.origin||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
+ document.getElementById('palette').close()
+ notify(t.search+'…')
+})

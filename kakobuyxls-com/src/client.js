@@ -25,9 +25,12 @@ function sync(){
  const count=inputs.filter(el=>el.checked).length
  if($('pickAll')){$('pickAll').checked=count===inputs.length;$('pickAll').indeterminate=!!count&&count<inputs.length}
 }
+function bindRows(){
 all('[data-pick]').forEach(el=>el.onchange=()=>{if(el.checked)saved[el.dataset.pick]=1;else delete saved[el.dataset.pick];sync()})
 if($('pickAll'))$('pickAll').onchange=e=>{for(let r of results){if(e.target.checked)saved[r.id]||=1;else delete saved[r.id]}sync()}
 sync()
+}
+bindRows()
 if($('grid')){
  function setView(mode){$('tableBox')?.classList.toggle('cards',mode==='grid');for(let k of ['list','grid'])$(k).classList.toggle('on',mode===k);localStorage.xlsView=mode}
  for(let k of ['grid','list'])$(k).onclick=()=>setView(k)
@@ -85,3 +88,37 @@ function download(format){
 }
 all('[data-format]').forEach(el=>el.onclick=()=>download(el.dataset.format))
 
+
+function resultUrl(href){
+ const u=new URL(href,location.href)
+ u.hash=''
+ u.searchParams.set('_rows','1')
+ return u.href
+}
+async function refreshSheet(attempt=0){
+ const box=$('sheetData')
+ if(!box)return
+ let data
+ try{
+  const r=await (window.sheetRequest||fetch(resultUrl(location.href),{signal:AbortSignal.timeout(32000)}))
+  window.sheetRequest=null
+  if(!r.ok)throw Error()
+  data=await r.json()
+  if(!Array.isArray(data.rows)||!data.body)throw Error()
+ }catch{
+  if(attempt===0)return setTimeout(()=>refreshSheet(1),800)
+  if(results.length)return
+  box.innerHTML='<p role="status">'+esc(t.error)+' <button class="outline">'+esc(t.retry)+'</button></p>'
+  box.querySelector('button').onclick=()=>{box.innerHTML='<p><progress></progress> '+esc(t.search)+'…'+'</p>';refreshSheet()}
+  return
+ }
+ if(results.length&&box.contains(document.activeElement))return
+ results.splice(0,results.length,...data.rows)
+ $('total').textContent=data.n.toLocaleString(l)
+ box.innerHTML=data.body
+ const art=document.querySelector('.hero .art')
+ if(art){art.outerHTML=data.art;document.querySelector('.hero .badge').lastChild.textContent=data.n.toLocaleString(l)+' '+t.products}
+ $('tableBox')?.classList.toggle('cards',!!$('grid')?.classList.contains('on'))
+ bindRows();format()
+}
+if(state.pending)refreshSheet()

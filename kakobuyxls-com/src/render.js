@@ -9,8 +9,11 @@ const pic=(url,alt,i=0)=>url?`<img alt="${esc(alt)}" ${i>=6?'loading=lazy':''} s
 const guideSlugs=['shopping-list','weidian-links','shoe-sizing','hoodies-and-jackets','image-search','warehouse-qc','shipping-cost','currency','styles','export-excel']
 const faqGroups=[[4,5],[6,7],[8,9],[10,12],[3,11],[13,14],[15,16],[17,18],[19,20],[21,22]]
 const logo=`<svg class="logo" viewBox="0 0 40 40"><rect x="10" y="2" width="28" height="36" rx="4" fill="#13945e"/><path fill="#68d8a3" d="M24 2H34Q38 2 38 6V14H24ZM10 14H24V26H10Z"/><path d="M24 14H38V26H24Z" fill="#28b577"/><rect x="1" y="9" width="23" height="23" rx="4" fill="#064f36"/><path d="m8 15 9 11m0-11L8 26" stroke="white" stroke-width="3"/></svg>Kakobuy<span>XLS</span>`
-async function render(request){
+async function render(request,ctx){
  const url=new URL(request.url),sp=url.searchParams,path=url.pathname
+ const fragment=sp.get('_rows')==='1'
+ sp.delete('_rows')
+ let pending=false
  const [lang,part='',id='']=path.split('/').filter(Boolean)
  const l=langs.includes(lang)?lang:'en',base='/'+l+'/',t=ui(l)
  const html=(s,code=200)=>seoPage(s,l,part,id,sp,code)
@@ -59,14 +62,37 @@ async function render(request){
  const back=`<a class="back" href="${base}finds/">${icon('left')} ${t.sheet}</a>`
  let title='Kakobuy '+t.sheet,main='',results=[],product=null,status=200
  if(isSheet){
- let {rows,n,pages}=await fetchRows({l,cat:part,q,page,sort})
+ const cache=globalThis.caches?.default
+ const key=url.origin+'/__catalog/v7/'+[l,part||'finds',sort,page,encodeURIComponent(q)].join('/')
+ const cached=await cache?.match(key).then(r=>r?.json()).catch(()=>null)
+ let data=cached?.data
+ if(!data||Date.now()-cached.time>300000){
+  if(fragment){
+   try{
+    data=await fetchRows({l,cat:part,q,page,sort})
+    if(!q&&!data.rows.length&&page===1)throw Error('Empty source')
+    if(!data.n&&!q&&!cat){data.n=productIds.length;data.pages=Math.ceil(data.n/60)}
+    if(cache&&ctx)ctx.waitUntil(cache.put(key,Response.json({time:Date.now(),data},{headers:{'Cache-Control':'public,max-age=86400'}})).catch(()=>{}))
+   }catch{
+    return Response.json({retry:true},{status:503,headers:{'Cache-Control':'no-store'}})
+   }
+  }else pending=true
+ }
+ if(!data){
+  const start=!q&&!cat&&page===1&&sort==='popular'
+  const rows=start?initialRows.map(r=>({...r,name:words[l]?extraName(r.name,l):l==='zh-TW'?trad(localName(r.name,'zh-CN')):localName(r.name,l)})):[]
+  data={rows,n:start?productIds.length:0,pages:start?Math.ceil(productIds.length/60):1}
+ }
+ const {rows,n,pages}=data
  results=rows
  let heading=cat?t[cat[2]]:q?t.result:(l==="en"?"All products":l==="zh-CN"?"全部商品":l==="zh-TW"?"全部商品":t.products)
  if(cat)title=`Kakobuy ${heading} · ${t.sheet}`
  const art=`<div class="art" dir=ltr aria-hidden=true><div class="paper"><div class="ribbon"><i></i><i></i><i></i><div></div></div><div class="letters"><span></span><span>A</span><span>B</span><span>C</span></div>${[rows[3],rows[0],rows[2],rows[7]].filter(Boolean).map((r,i)=>`<div class="xlrow"><span>${i+1}</span><div>${pic(r.image,'')}</div><div>${esc(r.name)}</div><div>¥${esc(r.price)}</div></div>`).join('')}</div><div class="xlbadge">X</div><svg class="cursor" viewBox="0 0 44 52"><path d="M4 3L39 27L23 30L17 46Z" fill="#c1fc70" stroke="#073e2f" stroke-width="3"/></svg></div>`
  const banner=`<div class="hero"><div class="heroBody"><div class="badge"><i></i>${n.toLocaleString(l)} ${t.products}</div><h1>Kakobuy <em>${t.sheet}</em></h1><p>${t.intro}</p>${search}</div>${art}</div>`
- main=(isHome?banner:`<div class="between innerSearch"><h1>${esc(title)}</h1>${search}</div>`)+`<section id="sheet"><div class="between bar"><h2>${esc(heading)} <small>${n.toLocaleString(l)}</small></h2><div class="controls"><label class="sort">${icon('sort')}<select id="sort" aria-label="${t.sort}">${(q?['new','asc','desc']:['popular','new','asc','desc']).map(k=>`<option value="${k}" ${sort===k?'selected':''}>${t[k]}</option>`).join('')}</select></label><div class="tabs"><button id="list" title="${t.table}" aria-label="${t.table}">${icon('list')}</button><button id="grid" title="${t.grid}" aria-label="${t.grid}">${icon('grid')}</button></div>${exp}</div></div><div class="cats"><a href="${base}finds/#sheet" class="${!cat&&!q?'on':''}">${icon('sheet')}${t.all}</a>${cats.map(([slug,_,k])=>`<a class="${part===slug?'on':''}" href="${base}${slug}/#sheet">${t[k]}</a>`).join('')}</div>${rows.length?table(rows.map(row).join('')):`<p>${t.empty}</p>`}<form class="pager">${page>1?`<a class="outline" href="${href({page:page-1})}">${icon('left')}</a>`:''}${q?`<input type=hidden name=q value="${esc(q)}">`:''}<input type=hidden name=sort value="${sort}"><input type=number name=page min=1 max="${pages}" value="${page}" aria-label="${t.page}"> / ${pages}<button class=outline>${t.go}</button>${page<pages?`<a class="outline" href="${href({page:page+1})}">${icon('next')}</a>`:''}</form></section><h2>${t.guides}</h2>${guides()}<h2>${t.faq}</h2>${[1,2,3,4].map(faqs).join('')}<a class="back" href="${base}faq/">${t.viewAll} ${icon('next')}</a>`
- }else if(part==='product'&&/^\d{1,7}$/.test(id)){
+ const body=`${pending&&!rows.length?'<p role="status"><progress></progress> '+esc(t.search)+'…'+'</p>':rows.length?table(rows.map(row).join('')):`<p>${t.empty}</p>`}<form class="pager" ${pending&&!rows.length?'style="display:none"':''}>${page>1?`<a class="outline" href="${href({page:page-1})}">${icon('left')}</a>`:''}${q?`<input type=hidden name=q value="${esc(q)}">`:''}<input type=hidden name=sort value="${sort}"><input type=number name=page min=1 max="${pages}" value="${page}" aria-label="${t.page}"> / ${pages}<button class=outline>${t.go}</button>${page<pages?`<a class="outline" href="${href({page:page+1})}">${icon('next')}</a>`:''}</form>`
+ main=(isHome?banner:`<div class="between innerSearch"><h1>${esc(title)}</h1>${search}</div>`)+`<section id="sheet"><div class="between bar"><h2>${esc(heading)} <small id="total">${pending&&!rows.length?'…':n.toLocaleString(l)}</small></h2><div class="controls"><label class="sort">${icon('sort')}<select id="sort" aria-label="${t.sort}">${(q?['new','asc','desc']:['popular','new','asc','desc']).map(k=>`<option value="${k}" ${sort===k?'selected':''}>${t[k]}</option>`).join('')}</select></label><div class="tabs"><button id="list" title="${t.table}" aria-label="${t.table}">${icon('list')}</button><button id="grid" title="${t.grid}" aria-label="${t.grid}">${icon('grid')}</button></div>${exp}</div></div><div class="cats"><a href="${base}finds/#sheet" class="${!cat&&!q?'on':''}">${icon('sheet')}${t.all}</a>${cats.map(([slug,_,k])=>`<a class="${part===slug?'on':''}" href="${base}${slug}/#sheet">${t[k]}</a>`).join('')}</div><div id="sheetData">${body}</div></section><h2>${t.guides}</h2>${guides()}<h2>${t.faq}</h2>${[1,2,3,4].map(faqs).join('')}<a class="back" href="${base}faq/">${t.viewAll} ${icon('next')}</a>`
+ if(fragment)return Response.json({rows,n,body,art},{headers:{'Cache-Control':'private,max-age=90','X-Robots-Tag':'noindex'}})
+ }else if(part==='product' &&/^\d{1,7}$/.test(id)){
  let d=await detail(id)
  if(!d){status=404;main=back+`<p>${t.skipped}</p>`}
  else{
@@ -87,6 +113,6 @@ async function render(request){
  const next=['my-list','tools','shoes','jackets','finds','finds','shipping','finds','finds','my-list'][x]
  main=back+`<h1>${title}</h1>`+(part==='qc'?[3,11,13,14].map(faqs).join(''):part==='download'?'<a class=btn href="'+base+'finds/">'+t.sheet+'</a>'+faqs(21)+faqs(22):'')+(x===-1?'':`<section class="panel article"><div class="steps">${[0,1,2].map(k=>'<div><b>0'+(k+1)+'</b><p>'+esc(t['step'+(x*3+k)])+'</p></div>').join('')}</div>${faqGroups[x].map(k=>`<h2>${t['q'+k]}</h2><p>${t['a'+k]}</p>`).join('')}${x===1?tool:x===6?calc:''}<a class=btn href="${base}${next}/">${t.nextStep} ${icon('next')}</a></section>`)+guides()
  }else{status=404;main=back+'404'}
- return html(`<!doctype html><html lang="${l}" dir="${l==='ar'?'rtl':'ltr'}"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1"><title>${esc(title)} | Kakobuy XLS</title><meta name="description" content="${esc(title+'. '+t.intro)}"><link rel=stylesheet href="/style.css?v=5"><link rel=icon href="data:image/svg+xml,${encodeURIComponent(logo.split('Kakobuy')[0].replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"'))}"></head><body><header><div class="wrap"><button id="menu" aria-label="${t.more}">${icon('menu')}</button><a class="brand" href="${base}">${logo}</a><nav>${nav}</nav><div class="account"><label>${icon('globe')}${l.toUpperCase().split('-')[0]}${icon('down')}<select id="language" aria-label="${t.language}">${langs.map(c=>`<option value="${c}" ${c===l?'selected':''}>${locales[c]}</option>`).join('')}</select></label><select id="currency" aria-label="${t.currency}">${'CNY USD EUR GBP CAD AUD JPY KRW PLN BRL CHF TWD HKD SGD SEK DKK NOK CZK INR IDR MYR MXN NZD RON THB TRY AED'.split(' ').map(c=>`<option>${c}</option>`).join('')}</select><a class="my" href="${base}my-list/" aria-label="${t.mine}">${icon('bookmark')}<span>${t.mine}</span><b id="count">0</b></a><a class="btn signup" target=_blank rel=noopener href="https://item3.kakobuy.com/register">${t.register}${icon('arrow')}</a></div></div></header><main class="wrap">${main}</main><footer class="wrap"><div>© 2026 Kakobuy XLS · ${t.independent}</div>${nav}<a href="${base}qc/">${t.qc}</a><a href="${base}shipping/">${t.shipping}</a><a href="https://www.exchangerate-api.com/" id=fx>ExchangeRate-API</a></footer><dialog><button class="close" aria-label="${t.close}" onclick="this.parentNode.close()">${icon('close')}</button><div id=content></div></dialog><div role=status id=toast></div><script>const state=${js({t,base,l,results,product,mine,palette:palettes[l]})}</script><script src="/client.js?v=5"></script></body></html>`,status)
+ return html(`<!doctype html><html lang="${l}" dir="${l==='ar'?'rtl':'ltr'}"><head><meta charset="utf-8">${pending?`<script>window.sheetRequest=(()=>{const u=new URL(location.href);u.hash="";u.searchParams.set("_rows","1");return fetch(u,{signal:AbortSignal.timeout(32000)}).catch(()=>null)})()</script>`:''}<meta name=viewport content="width=device-width,initial-scale=1"><title>${esc(title)} | Kakobuy XLS</title><meta name="description" content="${esc(title+'. '+t.intro)}"><link rel=stylesheet href="/style.css?v=5"><link rel=icon href="data:image/svg+xml,${encodeURIComponent(logo.split('Kakobuy')[0].replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"'))}"></head><body><header><div class="wrap"><button id="menu" aria-label="${t.more}">${icon('menu')}</button><a class="brand" href="${base}">${logo}</a><nav>${nav}</nav><div class="account"><label>${icon('globe')}${l.toUpperCase().split('-')[0]}${icon('down')}<select id="language" aria-label="${t.language}">${langs.map(c=>`<option value="${c}" ${c===l?'selected':''}>${locales[c]}</option>`).join('')}</select></label><select id="currency" aria-label="${t.currency}">${'CNY USD EUR GBP CAD AUD JPY KRW PLN BRL CHF TWD HKD SGD SEK DKK NOK CZK INR IDR MYR MXN NZD RON THB TRY AED'.split(' ').map(c=>`<option>${c}</option>`).join('')}</select><a class="my" href="${base}my-list/" aria-label="${t.mine}">${icon('bookmark')}<span>${t.mine}</span><b id="count">0</b></a><a class="btn signup" target=_blank rel=noopener href="https://item3.kakobuy.com/register">${t.register}${icon('arrow')}</a></div></div></header><main class="wrap">${main}</main><footer class="wrap"><div>© 2026 Kakobuy XLS · ${t.independent}</div>${nav}<a href="${base}qc/">${t.qc}</a><a href="${base}shipping/">${t.shipping}</a><a href="https://www.exchangerate-api.com/" id=fx>ExchangeRate-API</a></footer><dialog><button class="close" aria-label="${t.close}" onclick="this.parentNode.close()">${icon('close')}</button><div id=content></div></dialog><div role=status id=toast></div><script>const state=${js({pending,t,base,l,results,product,mine,palette:palettes[l]})}</script><script src="/client.js?v=7"></script></body></html>`,status)
 }
 
