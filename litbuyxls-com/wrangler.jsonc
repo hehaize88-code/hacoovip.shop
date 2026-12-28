@@ -1,0 +1,1 @@
+{"name":"litbuyxls-com","main":"worker/index.js","compatibility_date":"2026-10-01","workers_dev":false,"routes":[{"pattern":"litbuyxls.com","custom_domain":true},{"pattern":"www.litbuyxls.com","custom_domain":true}]}

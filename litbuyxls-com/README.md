@@ -1,0 +1,2 @@
+# LitBuy XLS
+Cloudflare Workers root is litbuyxls-com. Deploy the tested worker with npx wrangler deploy. No install or build command is required for deployment. Run npm test with Node 22+. The build command refreshes public cnfanshp.com HTML and exchange-rate snapshots, and can take several minutes. Product images are remote. No database or admin backend. Production analytics and public webmaster verification tags live in worker/settings.js.
