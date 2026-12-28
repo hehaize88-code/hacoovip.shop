@@ -1,0 +1,1 @@
+{"name":"kakobuyxls-com","private":true,"type":"module","scripts":{"build":"node scripts/render.mjs","test":"node scripts/test.mjs && node scripts/maps.mjs"}}
