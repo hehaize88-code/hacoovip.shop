@@ -1,0 +1,10 @@
+{
+  "name": "oopbuyxls-com",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "routes": [
+    {"pattern":"oopbuyxls.com","custom_domain":true},
+    {"pattern":"www.oopbuyxls.com","custom_domain":true}
+  ]
+}

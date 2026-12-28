@@ -1,0 +1,12 @@
+Dar|Katalgu|Kategoriji|Ritratti QC|Kunsinna|Gwidi|Artikli|Il-lista tiegħi|Salvati|Irreġistra
+Fittex prodotti, marki jew kategoriji|Fittex bi stampa|Waħħal stampa jew ġibha hawn|Agħżel stampa|Waħħal link jew numru tat-traċċar|Popolari|Taqsiriet|Katalgu|Qabbel l-aġenti|Konvertitur tal-links
+Innaviga|Iftaħ|Agħlaq|Waħħal stampa|Ara l-katalgu|Kategoriji|Prodotti ġodda|Offerti|Marki popolari|Kif tixtri
+Gwidi tax-xiri|Mistoqsijiet frekwenti|Ara kollox|Prodotti|Aġġornat|Fittex|Il-prezzijiet kollha|Taħt|Prezz|L-ogħla prezz
+L-inqas prezz|L-aktar ġodda|L-aktar li dehru|Esporta|Żid mal-lista|Miżjud|Qabbel|Neħħi|Kwantità|Total
+Baġit|Bilanċ|Il-lista tiegħek vojta|Neħħi l-filtri|Li jmiss|Ta’ qabel|Paġna|Mur|Grilja|Tabella
+Iftaħ fuq OopBuy|Ikkopja l-link|Ikkupjat|Ritratti tal-bejjiegħ|Ritratti QC biss|M’hemmx ritratti QC ivverifikati.|Iċċekkja l-prodott qabel tħallas.|Qabbel il-prezzijiet|Differenza fil-prezz|Agħżel mill-inqas żewġ prodotti.
+Subtotal|Kunsinna internazzjonali|Spejjeż oħra|Ħassar il-lista|Niżżel|Prodott|Kategorija|Stampa|Link|Numru tal-prodott
+Rati tal-kunsinna|Destinazzjoni|Piż|Tul|Wisa’|Għoli|Stima|Piż reali|Piż volumetriku|Piż li jitħallas
+Tariffa inizjali|Tariffa addizzjonali|Piż tal-unità|Diviżur tal-volum|Daħħal ir-rati tal-kunsinna.|Kalkulatur uffiċjali|Segwi pakkett|Numru tat-traċċar|Waħħal link tal-prodott|Ikkonverti
+Link mhux validu|Storja tal-kunsinni|Riżultati|Stampi simili|Ebda riżultat|Dettalji|Erġa’ pprova|Iċċekkja r-ritratti|Ritratti tal-bejjiegħ biss.|Sors mhux disponibbli
+Ixtri|Munita|Lingwa|Ara l-lista|Aktar|Agħżel il-paġna|Agħżel|Esporta l-għażla|Issejvjat fuq dan l-apparat|Gwida indipendenti

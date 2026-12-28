@@ -1,0 +1,20 @@
+What is the OopBuy spreadsheet?|A searchable catalog with prices, photos and links to review products on OopBuy.
+How do I find an item?|Search by name, brand or catalog ID. Use the camera for a photo match.
+Can I download an Excel file?|Select products or open My haul and choose Export. The workbook contains quantities, prices and links.
+How do I compare prices?|Choose Compare on two or more items and open the comparison bar.
+Where is my list saved?|In this browser on this device. Export a copy before clearing browser data.
+Does adding an item place an order?|No. Orders and payments happen on OopBuy.
+Which currency is used?|Catalog prices are in Chinese yuan. Other currencies are approximate conversions.
+Is shipping included?|No. Add delivery estimates separately in My haul.
+How do I estimate shipping?|Enter the packed weight, dimensions and route rates or use the official calculator.
+What are QC photos?|Inspection images of a particular warehouse order. They are displayed separately from listing photos.
+Why can I see only seller photos?|The listing has no separately identified inspection images available here.
+Can I search using a screenshot?|Yes. Crop to one product and paste, upload or drop the image in Search.
+Are uploaded images stored?|Photo matching runs in your browser. The uploaded photo stays on this device.
+Can I convert a Weidian URL?|Paste the full item URL into Link Converter and open the resulting product page.
+How do I track a parcel?|Use the tracking shortcut and check your shipment history on OopBuy.
+Why did the price change?|Different options can have different prices. Confirm the selected option before checkout.
+How do I check a size?|Compare the seller chart with a similar garment you own. Request measurements when needed.
+Can I return a product?|Check the seller and agent terms for your order before requesting an international shipment.
+Can I share a product?|Open the product and use Copy link to share its catalog page.
+Is this the official OopBuy website?|This is an independent catalog. Sign in and manage orders only on the official website.

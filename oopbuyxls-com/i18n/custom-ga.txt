@@ -1,0 +1,12 @@
+Baile|Catalóg|Catagóirí|Grianghraif QC|Seachadadh|Treoracha|Ailt|Mo liosta|Sábháilte|Cláraigh
+Cuardaigh táirgí, brandaí nó catagóirí|Cuardaigh le híomhá|Greamaigh íomhá nó tarraing anseo í|Roghnaigh íomhá|Greamaigh nasc nó uimhir rianaithe|Coitianta|Aicearraí|Catalóg|Cuir gníomhairí i gcomparáid|Tiontaire nasc
+Nascleanúint|Oscail|Dún|Greamaigh íomhá|Brabhsáil an chatalóg|Catagóirí|Táirgí nua|Margaí|Brandaí coitianta|Conas ceannach
+Treoracha siopadóireachta|Ceisteanna coitianta|Féach ar fad|Táirgí|Nuashonraithe|Cuardaigh|Gach praghas|Faoi|Praghas|Praghas is airde
+Praghas is ísle|Is déanaí|Is mó radharc|Easpórtáil|Cuir le mo liosta|Curtha leis|Déan comparáid|Bain|Cainníocht|Iomlán
+Buiséad|Fágtha|Tá do liosta folamh|Glan na scagairí|Ar aghaidh|Ar ais|Leathanach|Téigh|Greille|Tábla
+Oscail ar OopBuy|Cóipeáil nasc|Cóipeáilte|Grianghraif an díoltóra|Grianghraif QC amháin|Níl grianghraif QC deimhnithe ar fáil.|Seiceáil an táirge roimh íocaíocht.|Déan comparáid idir praghsanna|Difríocht praghais|Roghnaigh dhá tháirge ar a laghad.
+Fo-iomlán|Seachadadh idirnáisiúnta|Táillí eile|Glan an liosta|Íoslódáil|Táirge|Catagóir|Íomhá|Nasc|Uimhir an táirge
+Rátaí seachadta|Ceann scríbe|Meáchan|Fad|Leithead|Airde|Meastachán|Meáchan iarbhír|Meáchan toirtmhéadrach|Meáchan inmhuirir
+Táille tosaigh|Táille bhreise|Meáchan aonaid|Roinnteoir toirte|Cuir isteach na rátaí seachadta.|Áireamhán oifigiúil|Rianaigh beartán|Uimhir rianaithe|Greamaigh nasc táirge|Tiontaigh
+Nasc neamhbhailí|Stair seachadta|Torthaí|Íomhánna cosúla|Gan torthaí|Sonraí|Arís|Seiceáil grianghraif|Grianghraif an díoltóra amháin atá ar fáil.|Níl an fhoinse ar fáil
+Ceannaigh|Airgeadra|Teanga|Féach ar an liosta|Tuilleadh|Roghnaigh an leathanach|Roghnaigh|Easpórtáil an rogha|Sábháilte ar an ngléas seo|Treoir neamhspleách
