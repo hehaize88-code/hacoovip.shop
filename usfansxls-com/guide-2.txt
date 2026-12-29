@@ -1,0 +1,41 @@
+Imagine sending a friend a Weidian link to the cream sneakers you found on USFans. They open it and see black shoes in a different size. The address may still be correct. Many seller pages open on a default picture, and the item number identifies everything sold on that page. To share one pair reliably, you need to preserve the selection as well as the listing.
+
+## Read the three pieces of a product link
+
+A directory link brings you back to the page where you compared photos. A Weidian item link identifies the seller listing. A stock keeping unit, usually shortened to SKU, identifies one combination inside that listing. On a shoe page it might combine color, size and a particular version of the sole. The same cream upper in two sizes will generally have two different SKUs.
+
+The distinction matters whenever a seller uses numbered thumbnails. Picture 4 might mean cream in this listing and green in another. A number printed on a thumbnail is meaningful only with the surrounding seller information. Copying that number into another listing can produce a completely different selection.
+
+## Work through one real example
+
+Open the spreadsheet record for Weidian item 7721490300. At the time of review, the option labeled 1 paired with size 39 corresponded to SKU 129093534615. The item number and SKU are separate values. Use this pair to understand the format. A seller can revise a listing, so check the live options before relying on that combination.
+
+Select the thumbnail first. Watch the large photo and the text beside the option heading. Then choose the size. If a size becomes unavailable, go back to the first group and see which combinations remain. The page needs one valid choice from each required group before it can identify a single SKU. A disabled copy button during this step prevents an ambiguous selection from being shared.
+
+## Inspect the address before you send it
+
+Once a complete combination is selected, the page displays the SKU and a link field. Use the style copy button and paste the result into a private note. The itemID should match the number on the listing. Where the seller provides a SKU, look for skuId as well. Long encoded text after a hash can describe the selected variation. Avoid shortening the address by hand.
+
+If the browser refuses clipboard access, tap or click inside the field, select the complete address and copy it manually. A messaging app can clip punctuation at the end of a link. Put the link on its own line and send the readable color and size underneath. Your friend can now identify the intended variation even if the app opens a simplified view.
+
+## Move the item into USFans
+
+Use the USFans button to open the marketplace item through the agent. If you already copied the seller link, you can also use the product link entry on USFans. Wait for the option panel to load. Check the product ID, select the version and compare the resulting image with the one you saved.
+
+Some agent pages read only the marketplace item number. Other pages remember the most recent choice in your browser. A link that opens correctly for you might therefore start elsewhere for a friend. Review the cart line itself. Check the quantity and look for the actual option text, particularly when two variants have the same price.
+
+## When one seller page contains several products
+
+A clothing listing may combine a sweatshirt, sweatpants and a complete set. The same size letters can appear for all three. A size M selection alone tells you very little. Look for words indicating the included pieces and check which photo changes when you switch between them. If the listing offers a set but you need different sizes for the top and bottom, ask whether separate choices are possible.
+
+On a listing without public SKU information, save the general item link and capture the exact seller label. Never invent a SKU using the thumbnail position. If the seller requires a written customization, include that instruction separately in the proper order field and verify it with the agent before submitting.
+
+## Diagnose a link that keeps resetting
+Try opening the complete link in a second browser while keeping your original tab open. Compare the number after itemID in both views. If the numbers differ, inspect the copied text for a second link pasted into the same line or a redirect to a replacement listing. Restore the original from your saved note.
+If the item number agrees but the option resets, select the combination in the destination and check whether the confirmation line shows the desired color and size. If it does, preserve that confirmation. If the selection disappears again after adding it to the cart, remove the ambiguous line and ask the agent to confirm which combination can be ordered. Do this before making a second attempt, especially when the first line is still in the basket. A duplicated cart line can turn a link problem into an unwanted second purchase.
+
+## Build a short handoff note
+
+A helpful note contains the seller link, item ID, selected label, size, quantity and a distinguishing detail from the picture. For the shoe example you might add that the chosen thumbnail shows a particular sole color. Keep the note with the cart confirmation until the warehouse receives the item.
+
+If the warehouse photo later shows another style, compare the order record with your original note. The item number tells you whether the listing was right. The SKU and selected label tell you whether the choice was right. That distinction gives support a specific question to investigate and saves you from reconstructing the order from a cover image.

@@ -1,0 +1,43 @@
+A friend sends you a screenshot of a bag on a crowded desk. You can see a curved zipper and two short straps. You cannot read the brand. A keyword search for “black bag” returns pages of possibilities. Those two visible details are enough to start a more useful USFans image search.
+
+## Choose the first crop deliberately
+
+Keep the original screenshot. Make a copy that includes the complete bag with a small margin, cutting away the phone controls, captions and unrelated pictures. A crop that removes the handles can make a tote resemble a pouch. Leaving too much desk in the picture makes the background compete with the object.
+
+If the screenshot is a grid of options, isolate one square. The comparison works with the arrangement of light and dark areas, edges and color. A four by four collage has a strong repeating pattern. Searching the whole collage can bring back other grids even when the products inside them differ. Use the full grid only when you are trying to find that exact composite image.
+
+## Run two searches with different goals
+
+Use the camera beside the search field to choose the image from your device. Let the first results load and look at the overall shape of each candidate. A result with a similar outline but the wrong hardware may point you toward a useful category. Open promising results in separate tabs before switching the picture.
+
+For the second search, use the clearest alternate angle available. With the bag, try a side view showing the end of the zipper and the strap attachment. A second angle changes the features being compared. Cropping the same tiny region repeatedly can remove the evidence you need to distinguish two products.
+
+If you have the address of an image already displayed in this directory, use the image URL field. A product page address points to a document containing several images. Open the particular photograph and copy its image address instead. When you only have a link to an unfamiliar website, use a screenshot of the relevant item.
+
+## Understand what a match represents
+
+A direct image match can identify a photograph used in more than one product record. A visually similar result is a candidate that shares features with your upload. Neither result establishes seller identity, stock or current price. Compare the product numbers and open the relevant variations before saving a link.
+
+This directory searches the indexed catalog first. New photos and some seller variations can require a further scan. If the quick results miss a style you saw earlier, keep the search page open and use the extended search control. Check the progress indicator. A temporarily unavailable listing can leave a gap, particularly for variations that depend on a live seller response.
+
+## Compare features that are expensive to change
+
+For a bag, count the zipper pulls and examine how the straps attach. Check whether the seam continues beneath the side pocket and whether the base has protective feet. A different color balance can be caused by lighting. A missing seam or a different number of fasteners usually deserves a closer look.
+
+For shoes, compare the outline of the outsole and the number of eyelets. For clothing, look at the shape of a cuff, the direction of a pocket opening or the placement of a panel seam. Choose details visible in both the screenshot and the listing. Avoid relying on a feature hidden by a folded sleeve or a strong shadow.
+
+## Recover from a nearly correct result
+
+Suppose the search finds the correct bag shape in tan. Open that product and scroll through the option photos. A listing cover can represent a whole range of colors. Select black and check the strap type again. The black variant may be sold in a smaller size or with a different closure.
+
+If the listing contains no black version, take a useful keyword from the title, such as “crescent,” and combine it with the category. You now have a more targeted text search than you had at the start. Keep the original screenshot nearby to avoid drifting toward loosely similar results.
+
+## Try a controlled search with a known answer
+Before investing time in a difficult screenshot, open a product whose ID you know. Pick a detail image showing a distinctive texture or fastening. Use the image address to search, then compare the results with a second search using a screenshot of the same picture. This exercise shows how a direct lookup differs from a visual comparison.
+If the direct search succeeds but the screenshot performs poorly, look for borders, overlaid text or a different image orientation in the captured version. Remove the surrounding controls and try the full object again. If the same picture belongs to several listings, check more than the first card. A matching photograph can point to several product IDs. Save the one whose style panel includes the exact detail you care about, and verify that the size choices match your needs.
+
+## Save the evidence that led to the match
+
+Record the item ID and selected option together with a short description of the two features you matched. If a specific SKU is available, copy it after selecting all required values. Reopen the saved link in a fresh tab and check the variation. Should the seller replace the cover photo, the curved zipper and strap attachment will still tell you which bag you meant.
+
+Crop out addresses, chats and order numbers before using any image tool. This search computes a compact comparison signature in your browser for uploaded photos. An image URL is handled differently because the address itself must be compared, so avoid pasting private or signed links.
