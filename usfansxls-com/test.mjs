@@ -28,3 +28,8 @@ for(const src of ['http://www.usfansxls.com','https://www.usfansxls.com','http:/
  const r=await app.fetch(new Request(src+'/en/faq/?x=1'));assert.equal(r.status,308);assert.equal(r.headers.get('location'),origin+'/en/faq/?x=1')
 }
 assert.equal((await get('/unknown/')).status,404)
+assert.match(await (await get('/googledec2538cb510c9a8.html')).text(),/google-site-verification: googledec2538cb510c9a8.html/)
+assert.match(await (await get('/BingSiteAuth.xml')).text(),/5C3F81E3632C3A1AB9E5CF1F80D171BD/)
+const pages=await (await get('/en/faq/')).text()
+assert.equal((pages.match(/gtag\/js\?id=/g)||[]).length,1)
+assert(pages.includes('G-DX62100TN8'))

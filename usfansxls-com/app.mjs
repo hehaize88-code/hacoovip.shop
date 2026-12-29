@@ -31,7 +31,9 @@ function bindLanguagePicker(){
 async function render(request){
  const url=new URL(request.url), parts=url.pathname.split('/').filter(Boolean)
  const primary='https://usfansxls.com',host=primary,headTags=productionTags
+ if(url.pathname==="/googledec2538cb510c9a8.html")return new Response("google-site-verification: googledec2538cb510c9a8.html",{headers:{"content-type":"text/html; charset=utf-8"}})
  if(url.origin!==primary||url.pathname==='/en/')return Response.redirect(primary+(url.pathname==='/en/'?'/':url.pathname)+url.search,308)
+ if(url.pathname==='/BingSiteAuth.xml/'&&bingVerification)return Response.redirect(primary+'/BingSiteAuth.xml',308)
  if(url.pathname==='/BingSiteAuth.xml'&&bingVerification)return new Response('<?xml version="1.0"?><users><user>'+bingVerification+'</user></users>',{headers:{'content-type':'application/xml'}})
  if(url.pathname==='/latest-prices.json'){
  try{
