@@ -1,0 +1,24 @@
+const measurement=''
+const bingKey=''
+const googleKey=''
+const domain='superbuyxls.com'
+const tags=(bingKey?'<meta name="msvalidate.01" content="'+bingKey+'">':'')+(googleKey?'<meta name="google-site-verification" content="'+googleKey+'">':'')+(measurement?'<script async src="https://www.googletagmanager.com/gtag/js?id='+measurement+'"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","'+measurement+'");</script>':'')
+async function production(request,env,ctx){
+ const u=new URL(request.url)
+ if(![domain,'www.'+domain].includes(u.hostname))return new Response('Not found',{status:404})
+ if(u.hostname!==domain||u.protocol!=='https:'){
+ u.hostname=domain;u.protocol='https:';u.port='';
+ return Response.redirect(u.href,308)
+ }
+ if(u.pathname==='/robots.txt')return new Response('User-agent: *\nAllow: /\nDisallow: /visual-api/\nSitemap: https://'+domain+'/sitemap.xml\n',{headers:{'Content-Type':'text/plain; charset=utf-8'}})
+ if(u.pathname==='/en/'){u.pathname='/';return Response.redirect(u.href,308)}
+ const root=u.pathname==='/'
+ if(root)u.pathname='/en/'
+ const r=await render(new Request(u,request),env,ctx)
+ if(u.pathname==='/sitemap-en.xml')return new Response((await r.text()).replace('https://superbuyxls.com/en/</loc>','https://superbuyxls.com/</loc>'),{headers:r.headers})
+ if(!r.headers.get('content-type')?.includes('text/html'))return r
+ const headers=new Headers(r.headers)
+ if(r.ok&&!u.searchParams.has('q')&&!u.searchParams.has('photo')&&!u.searchParams.has('sig')&&!/\/(saved|info|feed|suggest)\//.test(u.pathname))headers.delete('x-robots-tag')
+ return new Response((await r.text()).replaceAll('https://superbuyxls.com/en/"','https://superbuyxls.com/"').replace('</head>',tags+'</head>'),{status:r.status,headers})
+}
+export default {fetch:production}
