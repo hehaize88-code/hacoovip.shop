@@ -13,6 +13,23 @@ async function production(request,env,ctx){
  if(u.pathname==='/robots.txt')return new Response('User-agent: *\nAllow: /\nDisallow: /visual-api/\nSitemap: https://'+domain+'/sitemap.xml\n',{headers:{'Content-Type':'text/plain; charset=utf-8'}})
  if(u.pathname==='/en/'){u.pathname='/';return Response.redirect(u.href,308)}
  if(u.pathname==='/googledec2538cb510c9a8.html')return new Response('google-site-verification: googledec2538cb510c9a8.html',{headers:{'Content-Type':'text/html; charset=utf-8'}})
+ const group=/^\/sitemap-group-([123])\.xml$/.exec(u.pathname)
+ if(group){
+  const start=(Number(group[1])-1)*8
+  const ids=[...new Set((await cachedRows()).map(row=>row[0]))].slice(0,6200)
+  const parts=[]
+  for(const lang of Object.keys(languages).slice(start,start+8)){
+   for(const kind of ['','articles-','categories-']){
+    const page=await render(new Request(u.origin+'/sitemap-'+kind+lang+'.xml'),env,ctx)
+    const xml=await page.text()
+    if(!page.ok||!xml.includes('</urlset>'))throw Error('Missing sitemap')
+    parts.push(xml.slice(xml.indexOf('<url>'),xml.lastIndexOf('</urlset>')).replace('https://superbuyxls.com/en/</loc>','https://superbuyxls.com/</loc>'))
+   }
+   const prefix='<url><loc>https://'+domain+'/'+lang+'/product/'
+   parts.push(prefix+ids.join('/</loc></url>'+prefix)+'/</loc></url>')
+  }
+  return new Response('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+parts.join('')+'</urlset>',{headers:{'content-type':'application/xml; charset=utf-8','cache-control':'public,max-age=3600'}})
+ }
  const root=u.pathname==='/'
  if(root)u.pathname='/en/'
  const r=await render(new Request(u,request),env,ctx)
