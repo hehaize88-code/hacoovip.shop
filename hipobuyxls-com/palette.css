@@ -1,0 +1,65 @@
+html:has(#palette[open]){overflow:hidden}
+#palette{--red:#ff5454;--block:#241f20;--fg:#fffafa;color:var(--fg);background:#151112;border:1px solid #40393b;border-radius:17px;padding:0;width:min(674px,94vw);max-width:none;max-height:min(94dvh,820px);box-shadow:0 24px 90px #0007;overflow:hidden;font:14px/1.35 Inter,"Segoe UI",Arial,sans-serif;color-scheme:dark}
+#palette[open]{display:flex;flex-direction:column}
+#palette::backdrop{background:#070606b5;backdrop-filter:blur(4px)}
+#palette button,#palette a{color:inherit;font-size:inherit;text-align:start}
+#palette :focus-visible:not(input),#palette .focused{outline:2px solid var(--red);outline-offset:-2px}
+#command{display:flex;align-items:center;flex:none;gap:7px;margin:10px 12px 7px;padding:5px 7px;background:#fff;color:#181416;border-radius:13px;box-shadow:0 0 0 3px #151112,0 0 0 6px white}
+#command button{height:40px;min-width:40px;display:grid;place-items:center;background:#f1efef;font-weight:650;font-size:12px;border-radius:10px}
+#command button:first-child{min-width:30px;color:#c7141c;background:white}
+#command svg{stroke-width:2.4}
+#command #pickImage svg,#imageDrop svg{fill:currentColor;fill-rule:evenodd;width:16px;stroke-width:1}
+#command input{flex:1;min-width:0;font-size:17px;color:#191619;background:white;outline:none;caret-color:#dd3131;color-scheme:light}
+#command input::placeholder{color:#666263;opacity:1}
+#palette .inside{padding:17px 12px 16px;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#675e5e transparent}
+#palette .entry,#palette .popular a,#palette .fastCat a,#palette .shortcuts>*,#response>a,#response>button{background:var(--block);display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;font-weight:600;min-width:0;overflow-wrap:anywhere}
+#palette .entry{width:100%;margin-bottom:10px}
+#palette .entry span{flex:1}
+#palette #imageDrop{min-height:66px;gap:14px;padding:12px 14px}
+#imageDrop small{display:block;color:#cfc7c9;font-size:13px;font-weight:400;margin-top:4px}
+#imageDrop strong{background:#3a3436;padding:9px 13px;border-radius:11px;font-size:13px;font-weight:600}
+#palette i{display:grid;place-items:center;width:34px;height:34px;flex:none;border-radius:9px;background:#401f22;color:var(--red)}
+#palette i svg{width:17px}
+#palette #imageDrop i{width:42px;height:42px;border-radius:4px;background:radial-gradient(#502325,#271b1d);outline:1px dashed #cf3538}
+#palette #pasteLink i{background:#0e0b0c}
+#palette #pasteLink{font-weight:400}
+#palette h4{font-size:13px;margin:16px 2px 9px}
+#palette .popular{display:flex;gap:7px;flex-wrap:wrap}
+#palette .popular a{padding:8px 12px;font-size:13px}
+#palette .fastCat,#palette .shortcuts{display:grid;gap:8px;grid-template-columns:repeat(4,minmax(0,1fr))}
+#palette .fastCat a{padding:12px;min-height:50px}
+#palette .fastCat svg{width:22px;height:22px}
+#palette .shortcuts{grid-template-columns:repeat(3,minmax(0,1fr))}
+#palette .shortcuts>*{padding:8px;gap:8px;font-size:13px}
+#palette .inside :is(button,a):hover,#palette .inside .focused,#palette.drag #imageDrop{background:#3b3032}
+#palette.drag #imageDrop,.search.drag{outline:2px dashed #ff5959}
+#palette .keys{display:flex;align-items:center;gap:15px;background:#0e0b0c;color:#bdb6b8;padding:12px;font-size:12px;flex-wrap:wrap}
+#palette .keys span:last-child{margin-inline-start:auto}
+#palette kbd{border-radius:4px;font:600 11px Arial;color:#ddd7d9;background:#282426;padding:4px 6px;margin-inline-end:3px}
+#response:not(:empty){padding-bottom:11px}
+#response>a,#response>button{margin:0 0 5px;width:100%}
+#response svg,#response .between button{color:var(--red)}
+#response img{width:44px;height:44px;object-fit:cover;border-radius:7px}
+.responseNote{padding:7px 4px;color:#e5d9d9}
+#agents{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:15px}
+#agents>div{border:1px solid #463d40;border-radius:12px;padding:15px;min-width:0}
+#agents label{display:block;font-size:13px}
+#agents input{display:block;width:100%;padding:9px;background:#292426;border-radius:8px;margin:6px 0 14px}
+#agents output{color:#ff8689}
+@media(max-width:600px){
+#palette{width:96vw;margin:10px auto;max-height:calc(100dvh - 20px);font-size:13px}
+#palette .keys{display:none}
+#palette .inside{padding:13px 9px}
+#command input{font-size:16px}
+#command{gap:3px;padding:4px}
+#command button{height:35px;min-width:34px}
+#palette #imageDrop{padding:9px;gap:9px}
+#imageDrop strong{max-width:29%;padding:8px;font-size:12px}
+#imageDrop small{font-size:12px}
+#palette .fastCat{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+#palette .fastCat a{padding:8px 11px;min-height:40px}
+#palette .shortcuts>*{flex-direction:column;text-align:center;font-size:12px}
+#palette .popular a{padding:7px 10px;font-size:12px}
+#palette .popular{gap:6px}
+#agents{gap:6px}#agents>div{padding:9px}
+}
