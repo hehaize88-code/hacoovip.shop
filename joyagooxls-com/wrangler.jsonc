@@ -1,1 +1,19 @@
-{"name":"joyagooxls-com","main":"dist/server/index.js","compatibility_date":"2026-12-28","workers_dev":false,"routes":[{"pattern":"joyagooxls.com","custom_domain":true},{"pattern":"www.joyagooxls.com","custom_domain":true}]}
+{
+  "name": "joyagooxls-com",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-12-28",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "joyagooxls.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.joyagooxls.com",
+      "custom_domain": true
+    }
+  ],
+  "vars": {
+    "GA4_MEASUREMENT_ID": "G-WCL0CDS5FE"
+  }
+}
