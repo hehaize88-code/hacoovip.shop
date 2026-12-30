@@ -1,0 +1,12 @@
+name = "blackedoutfc-store"
+main = "dist/worker.mjs"
+compatibility_date = "2026-12-29"
+workers_dev = true
+routes = [
+  { pattern = "blackedoutfc.store", custom_domain = true },
+  { pattern = "www.blackedoutfc.store", custom_domain = true }
+]
+[[d1_databases]]
+binding = "DB"
+database_name = "blackedoutfc-store-community"
+database_id = "faba2a40-6633-4e94-86d1-13bcfca8629a"
