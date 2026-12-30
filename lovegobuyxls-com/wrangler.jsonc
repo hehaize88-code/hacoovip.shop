@@ -4,7 +4,16 @@
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
   "routes": [
-    { "pattern": "lovegobuyxls.com", "custom_domain": true },
-    { "pattern": "www.lovegobuyxls.com", "custom_domain": true }
-  ]
+    {
+      "pattern": "lovegobuyxls.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.lovegobuyxls.com",
+      "custom_domain": true
+    }
+  ],
+  "vars": {
+    "GA4_MEASUREMENT_ID": "G-74BHKX6R40"
+  }
 }
