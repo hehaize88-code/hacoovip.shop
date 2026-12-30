@@ -10,3 +10,6 @@ routes = [
 binding = "DB"
 database_name = "blackedoutfc-store-community"
 database_id = "faba2a40-6633-4e94-86d1-13bcfca8629a"
+
+[vars]
+GA4_MEASUREMENT_ID = "G-WLGXK1T30L"
